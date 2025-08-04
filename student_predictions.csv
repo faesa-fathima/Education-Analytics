@@ -1,0 +1,560 @@
+id,first_name,last_name,email,gender,part_time_job,absence_days,extracurricular_activities,weekly_self_study_hours,career_aspiration,math_score,history_score,physics_score,chemistry_score,biology_score,english_score,geography_score,attendance_rate,avg_score,performance,predicted_performance
+1,Paul,Casey,paul.casey.1@gslingacademy.com,male,False,3,False,27,Lawyer,76,81,30,83,63,80,87,0.7193691647944794,63.0,Pass,Pass
+2,Danielle,Sandoval,danielle.sandoval.2@gslingacademy.com,female,False,2,False,47,Doctor,40,86,64,60,90,88,90,0.9868060752561248,54.666666666666664,Pass,Pass
+3,Tina,Andrews,tina.andrews.3@gslingacademy.com,female,False,9,True,13,Government Officer,85,97,87,30,65,77,94,0.6485250873441426,67.33333333333333,Pass,Pass
+4,Tara,Clark,tara.clark.4@gslingacademy.com,female,False,5,False,3,Artist,69,74,49,56,89,63,86,0.8361599004538741,58.0,Pass,Pass
+5,Anthony,Campos,anthony.campos.5@gslingacademy.com,male,False,5,False,10,Unknown,87,77,77,55,80,74,76,0.7517862706351908,73.0,Pass,Pass
+6,Kelly,Wade,kelly.wade.6@gslingacademy.com,female,False,2,False,26,Unknown,59,100,88,49,72,80,84,0.8077974365548924,65.33333333333333,Pass,Pass
+7,Anthony,Smith,anthony.smith.7@gslingacademy.com,male,False,3,True,23,Software Engineer,80,96,66,34,88,76,64,0.6163506485255841,60.0,Pass,Pass
+8,George,Short,george.short.8@gslingacademy.com,male,True,2,True,34,Software Engineer,61,95,72,43,84,70,85,0.9869458642191562,58.666666666666664,Pass,Pass
+9,Stanley,Gutierrez,stanley.gutierrez.9@gslingacademy.com,male,False,6,False,25,Unknown,54,68,59,38,81,74,72,0.9982876295360742,50.333333333333336,Pass,Pass
+10,Audrey,Simpson,audrey.simpson.10@gslingacademy.com,female,False,3,True,18,Teacher,56,69,33,94,67,71,73,0.6228604442070343,61.0,Pass,Pass
+11,Gabrielle,White,gabrielle.white.11@gslingacademy.com,female,False,2,False,7,Teacher,82,60,33,95,71,81,66,0.6663214426507391,70.0,Pass,Pass
+12,Clinton,Randolph,clinton.randolph.12@gslingacademy.com,male,False,1,False,7,Unknown,55,61,94,72,87,64,61,0.7438445448822559,73.66666666666667,Pass,Pass
+13,Patricia,Gomez,patricia.gomez.13@gslingacademy.com,female,True,7,False,4,Business Owner,98,59,62,78,89,65,73,0.9813847737465416,79.33333333333333,Pass,Pass
+14,Pamela,Jackson,pamela.jackson.14@gslingacademy.com,female,False,10,False,2,Business Owner,32,94,31,89,57,90,63,0.6676738086525428,50.666666666666664,Pass,Pass
+15,Laura,Jackson,laura.jackson.15@gslingacademy.com,female,False,3,False,39,Doctor,52,90,82,70,92,95,87,0.7982834041425027,68.0,Pass,Pass
+16,Roger,Wiley,roger.wiley.16@gslingacademy.com,male,False,6,False,0,Business Owner,43,50,78,34,79,74,84,0.9853796744051203,51.666666666666664,Pass,Pass
+17,Vicki,Thompson,vicki.thompson.17@gslingacademy.com,female,False,3,True,30,Scientist,95,64,42,44,80,89,72,0.6670586384473958,60.333333333333336,Pass,Pass
+18,Maxwell,Davidson,maxwell.davidson.18@gslingacademy.com,male,False,2,True,28,Software Engineer,57,83,94,95,93,76,77,0.698914778096478,82.0,Pass,Pass
+19,Jonathan,Werner,jonathan.werner.19@gslingacademy.com,male,False,1,False,37,Doctor,75,87,58,35,97,87,86,0.7935128753221214,56.0,Pass,Pass
+20,Angela,Rios,angela.rios.20@gslingacademy.com,female,False,2,False,27,Software Engineer,72,65,66,38,66,72,100,0.7128441953038399,58.666666666666664,Pass,Pass
+21,Tim,Nichols,tim.nichols.21@gslingacademy.com,male,True,3,False,15,Software Engineer,81,90,74,92,73,97,72,0.7988944239599858,82.33333333333333,Pass,Pass
+22,Kyle,Willis,kyle.willis.22@gslingacademy.com,male,False,8,False,4,Business Owner,72,55,74,76,83,88,88,0.7545205001682498,74.0,Pass,Pass
+23,Shannon,Simpson,shannon.simpson.23@gslingacademy.com,female,False,9,False,2,Business Owner,75,72,31,85,71,54,90,0.7397866804377234,63.666666666666664,Pass,Pass
+24,Sean,Griffin,sean.griffin.24@gslingacademy.com,male,False,9,False,1,Business Owner,69,76,67,45,56,80,79,0.9888917635430499,60.333333333333336,Pass,Pass
+25,Cassandra,West,cassandra.west.25@gslingacademy.com,female,False,4,False,35,Software Engineer,83,91,58,78,95,88,93,0.7952640147655463,73.0,Pass,Pass
+26,Patricia,Chavez,patricia.chavez.26@gslingacademy.com,female,False,5,False,22,Doctor,61,86,56,54,93,90,99,0.6997088922853859,57.0,Pass,Pass
+27,Jason,Williams,jason.williams.27@gslingacademy.com,male,False,3,False,34,Banker,49,77,80,82,63,90,90,0.8813778808108634,70.33333333333333,Pass,Pass
+28,Peter,Gibbs,peter.gibbs.28@gslingacademy.com,male,False,0,False,23,Writer,61,75,63,69,81,96,85,0.6043257047731972,64.33333333333333,Pass,Pass
+29,Jeffrey,Blanchard,jeffrey.blanchard.29@gslingacademy.com,male,False,1,True,17,Accountant,43,65,53,36,76,77,83,0.9585613884669287,44.0,Fail,Fail
+30,Carol,Hill,carol.hill.30@gslingacademy.com,female,False,3,False,19,Accountant,98,100,64,96,30,74,73,0.6340211724999734,86.0,Pass,Pass
+31,Angie,Miller,angie.miller.31@gslingacademy.com,female,False,0,False,14,Software Engineer,44,69,56,53,88,85,72,0.8864941349944946,51.0,Pass,Pass
+32,Cynthia,Knapp,cynthia.knapp.32@gslingacademy.com,female,False,4,False,30,Designer,40,68,95,97,82,85,72,0.7723813477264798,77.33333333333333,Pass,Pass
+33,Timothy,Bryant,timothy.bryant.33@gslingacademy.com,male,False,4,False,30,Accountant,73,96,60,86,85,62,62,0.830505391964843,73.0,Pass,Pass
+34,Phyllis,Diaz,phyllis.diaz.34@gslingacademy.com,female,False,1,False,24,Banker,72,84,74,34,78,77,68,0.7008082049864448,60.0,Pass,Pass
+35,Lisa,Burns,lisa.burns.35@gslingacademy.com,female,False,3,True,31,Unknown,51,93,65,73,86,69,62,0.8951874139376581,63.0,Pass,Pass
+36,Kelly,Farley,kelly.farley.36@gslingacademy.com,female,False,1,False,21,Unknown,59,70,34,49,80,66,65,0.6718134874342665,47.333333333333336,Fail,Fail
+37,Ryan,Lee,ryan.lee.37@gslingacademy.com,male,False,2,True,19,Construction Engineer,39,94,90,32,89,91,96,0.7850998331799204,53.666666666666664,Pass,Pass
+38,Michael,Gilmore,michael.gilmore.38@gslingacademy.com,male,False,1,False,29,Construction Engineer,55,100,84,91,81,91,88,0.6769629066988447,76.66666666666667,Pass,Pass
+39,Miguel,Martinez,miguel.martinez.39@gslingacademy.com,male,False,4,False,21,Banker,63,64,50,97,94,82,78,0.8516959667669552,70.0,Pass,Pass
+40,Christopher,Taylor,christopher.taylor.40@gslingacademy.com,male,False,4,False,18,Accountant,70,60,48,61,60,83,95,0.9124722777844498,59.666666666666664,Pass,Pass
+41,Emily,Holloway,emily.holloway.41@gslingacademy.com,female,False,4,False,31,Software Engineer,33,97,60,46,79,81,81,0.7094348085114238,46.333333333333336,Fail,Fail
+42,Jesus,Rasmussen,jesus.rasmussen.42@gslingacademy.com,male,True,7,False,4,Business Owner,37,55,88,86,88,56,86,0.9507501140876015,70.33333333333333,Pass,Pass
+43,Lauren,Farmer,lauren.farmer.43@gslingacademy.com,female,True,6,False,3,Business Owner,91,94,53,54,87,98,63,0.8436034872571857,66.0,Pass,Pass
+44,Pamela,Cole,pamela.cole.44@gslingacademy.com,female,False,4,False,3,Game Developer,44,99,93,97,91,68,66,0.8511309583542854,78.0,Pass,Pass
+45,David,Gillespie,david.gillespie.45@gslingacademy.com,male,True,4,False,3,Business Owner,46,99,34,65,53,95,83,0.7805665017353971,48.333333333333336,Fail,Fail
+46,Kenneth,Davis,kenneth.davis.46@gslingacademy.com,male,True,5,True,5,Business Owner,64,53,67,72,84,53,96,0.880435969383141,67.66666666666667,Pass,Pass
+47,Elizabeth,Martin,elizabeth.martin.47@gslingacademy.com,female,False,5,True,27,Lawyer,31,85,86,77,100,91,87,0.7848316404542761,64.66666666666667,Pass,Pass
+48,Billy,Soto,billy.soto.48@gslingacademy.com,male,False,0,True,28,Stock Investor,95,98,67,84,97,65,65,0.8095340280461638,82.0,Pass,Pass
+49,Kimberly,Kelly,kimberly.kelly.49@gslingacademy.com,female,False,4,False,32,Unknown,44,78,61,93,64,68,100,0.7279400013963778,66.0,Pass,Pass
+50,Sonia,Noble,sonia.noble.50@gslingacademy.com,female,False,0,False,14,Accountant,88,89,62,68,30,83,74,0.7796024297242325,72.66666666666667,Pass,Pass
+51,Christopher,Stewart,christopher.stewart.51@gslingacademy.com,male,False,6,True,16,Stock Investor,48,72,42,53,89,87,94,0.897557201383492,47.666666666666664,Fail,Fail
+52,Sandra,Thornton,sandra.thornton.52@gslingacademy.com,female,False,2,False,24,Lawyer,68,81,50,33,85,86,61,0.6140560181989311,50.333333333333336,Pass,Pass
+53,Luke,Shannon,luke.shannon.53@gslingacademy.com,male,False,9,False,0,Business Owner,46,70,88,33,82,51,70,0.6798516421921272,55.666666666666664,Pass,Pass
+54,Lindsay,Pruitt,lindsay.pruitt.54@gslingacademy.com,female,False,3,False,32,Banker,90,96,75,63,89,98,68,0.6143243685819095,76.0,Pass,Pass
+55,Jamie,Taylor,jamie.taylor.55@gslingacademy.com,male,False,2,False,3,Game Developer,53,100,66,46,60,77,83,0.8154755972070408,55.0,Pass,Pass
+56,Jennifer,Murphy,jennifer.murphy.56@gslingacademy.com,female,False,6,False,31,Software Engineer,62,60,68,40,76,71,99,0.9179227383696359,56.666666666666664,Pass,Pass
+57,Melissa,Lee,melissa.lee.57@gslingacademy.com,female,False,3,False,21,Unknown,93,72,60,44,87,81,62,0.763247241350643,65.66666666666667,Pass,Pass
+58,David,Vaughn,david.vaughn.58@gslingacademy.com,male,True,2,False,18,Banker,63,78,56,46,67,78,99,0.873257262216529,55.0,Pass,Pass
+59,Jacob,Hanson,jacob.hanson.59@gslingacademy.com,male,False,7,False,26,Software Engineer,82,89,91,82,91,95,77,0.8176791630730988,85.0,Pass,Pass
+60,Casey,May,casey.may.60@gslingacademy.com,male,False,4,False,23,Software Engineer,37,99,39,81,85,96,98,0.7978178411071902,52.333333333333336,Pass,Pass
+61,Michelle,Roman,michelle.roman.61@gslingacademy.com,female,False,2,False,1,Game Developer,64,81,76,59,78,83,76,0.8134507948997792,66.33333333333333,Pass,Pass
+62,Brittany,Koch,brittany.koch.62@gslingacademy.com,female,False,5,False,33,Lawyer,35,86,58,99,99,88,73,0.7386795402951319,64.0,Pass,Pass
+63,Brian,Lewis,brian.lewis.63@gslingacademy.com,male,False,7,False,2,Business Owner,58,65,65,75,52,96,62,0.6197656330590923,66.0,Pass,Pass
+64,Veronica,Cameron,veronica.cameron.64@gslingacademy.com,female,False,1,False,34,Banker,47,97,66,31,67,95,69,0.9332879815123457,48.0,Fail,Fail
+65,Eric,Reyes,eric.reyes.65@gslingacademy.com,male,False,2,False,18,Construction Engineer,83,73,57,38,63,80,78,0.8905874895701076,59.333333333333336,Pass,Pass
+66,Kristy,Weber,kristy.weber.66@gslingacademy.com,female,True,6,False,2,Business Owner,81,54,96,55,76,96,88,0.7972514852251322,77.33333333333333,Pass,Pass
+67,Anthony,Smith,anthony.smith.67@gslingacademy.com,male,False,3,False,27,Software Engineer,54,86,76,75,100,71,80,0.9734363413541813,68.33333333333333,Pass,Pass
+68,Steven,Stephens,steven.stephens.68@gslingacademy.com,male,False,2,False,8,Real Estate Developer,51,64,64,71,72,97,91,0.8982275817366919,62.0,Pass,Pass
+69,Henry,Davis,henry.davis.69@gslingacademy.com,male,False,4,False,14,Software Engineer,76,70,86,60,81,71,88,0.7536807224066371,74.0,Pass,Pass
+70,Raymond,Shea,raymond.shea.70@gslingacademy.com,male,False,10,True,22,Banker,69,81,85,93,91,87,83,0.8851237441829043,82.33333333333333,Pass,Pass
+71,Jill,Perez,jill.perez.71@gslingacademy.com,female,False,1,False,15,Designer,61,66,65,77,86,88,70,0.9510536914435612,67.66666666666667,Pass,Pass
+72,Kimberly,Bonilla,kimberly.bonilla.72@gslingacademy.com,female,True,3,False,22,Writer,69,87,67,94,93,97,73,0.8062386167102106,76.66666666666667,Pass,Pass
+73,Louis,Edwards,louis.edwards.73@gslingacademy.com,male,True,10,False,1,Business Owner,68,70,54,79,59,78,80,0.9755945203342531,67.0,Pass,Pass
+74,Michael,Hodge,michael.hodge.74@gslingacademy.com,male,True,8,False,3,Business Owner,50,54,42,47,99,58,68,0.8918043534514094,46.333333333333336,Fail,Fail
+75,Anna,Li,anna.li.75@gslingacademy.com,female,False,2,False,20,Software Engineer,32,100,46,45,73,81,87,0.6580152267571099,41.0,Fail,Fail
+76,Andrea,Case,andrea.case.76@gslingacademy.com,female,False,7,True,27,Software Engineer,55,90,84,33,100,98,77,0.9485543179171947,57.333333333333336,Pass,Pass
+77,Jennifer,Garcia,jennifer.garcia.77@gslingacademy.com,female,False,3,False,24,Software Engineer,97,63,34,56,89,99,80,0.8877095203413499,62.333333333333336,Pass,Pass
+78,Rhonda,Davenport,rhonda.davenport.78@gslingacademy.com,female,False,1,True,5,Unknown,39,91,98,46,74,93,65,0.6195142800460733,61.0,Pass,Pass
+79,Chelsea,Craig,chelsea.craig.79@gslingacademy.com,female,False,7,False,34,Unknown,82,94,61,76,68,77,64,0.8927439788699092,73.0,Pass,Pass
+80,Shawn,Chase,shawn.chase.80@gslingacademy.com,male,False,3,False,16,Software Engineer,31,79,72,45,93,75,92,0.8575358904462633,49.333333333333336,Fail,Fail
+81,Elizabeth,Calhoun,elizabeth.calhoun.81@gslingacademy.com,female,True,3,False,3,Business Owner,76,67,55,84,62,58,65,0.6010799477028631,71.66666666666667,Pass,Pass
+82,Lisa,Harris,lisa.harris.82@gslingacademy.com,female,False,1,False,15,Stock Investor,88,67,68,33,91,61,67,0.6530961912628007,63.0,Pass,Pass
+83,Carol,Snyder,carol.snyder.83@gslingacademy.com,female,False,7,False,11,Government Officer,47,80,81,70,95,92,75,0.7075955668146154,66.0,Pass,Pass
+84,Charles,Butler,charles.butler.84@gslingacademy.com,male,False,7,False,32,Scientist,46,65,55,62,88,93,72,0.8516976815105313,54.333333333333336,Pass,Pass
+85,James,Dawson,james.dawson.85@gslingacademy.com,male,False,3,False,28,Unknown,55,67,99,43,65,73,87,0.9625296384040549,65.66666666666667,Pass,Pass
+86,Dennis,Kim,dennis.kim.86@gslingacademy.com,male,False,1,False,24,Software Engineer,59,71,35,49,70,77,66,0.7183589081348624,47.666666666666664,Fail,Fail
+87,Jennifer,Berry,jennifer.berry.87@gslingacademy.com,female,False,2,False,9,Government Officer,98,76,34,44,92,67,90,0.8340800087349716,58.666666666666664,Pass,Pass
+88,Yvette,Bridges,yvette.bridges.88@gslingacademy.com,female,False,3,True,14,Software Engineer,52,95,91,98,81,63,70,0.800179971148502,80.33333333333333,Pass,Pass
+89,Robert,Atkins,robert.atkins.89@gslingacademy.com,male,False,3,False,16,Stock Investor,43,96,57,89,69,89,100,0.7649946644355762,63.0,Pass,Pass
+90,William,Brown,william.brown.90@gslingacademy.com,male,False,3,False,29,Software Engineer,41,75,76,35,62,85,73,0.7314118762435265,50.666666666666664,Pass,Pass
+91,Patrick,Parker,patrick.parker.91@gslingacademy.com,male,False,0,False,14,Accountant,85,78,72,45,32,65,68,0.849802247742265,67.33333333333333,Pass,Pass
+92,James,Santiago,james.santiago.92@gslingacademy.com,male,False,4,False,10,Government Officer,48,82,93,80,62,98,93,0.6883878645701932,73.66666666666667,Pass,Pass
+93,Robert,Parsons,robert.parsons.93@gslingacademy.com,male,False,5,False,31,Software Engineer,88,73,42,96,87,98,83,0.627421600613119,75.33333333333333,Pass,Pass
+94,Jacob,Brown,jacob.brown.94@gslingacademy.com,male,False,4,False,34,Stock Investor,40,92,79,89,84,67,86,0.8824209618209664,69.33333333333333,Pass,Pass
+95,Natalie,Robinson,natalie.robinson.95@gslingacademy.com,female,False,5,False,3,Unknown,38,79,65,52,64,93,85,0.7459407621550953,51.666666666666664,Pass,Pass
+96,Victoria,Jones,victoria.jones.96@gslingacademy.com,female,False,2,True,34,Software Engineer,91,98,88,99,81,64,94,0.8623219936261172,92.66666666666667,Pass,Pass
+97,Natasha,Hansen,natasha.hansen.97@gslingacademy.com,female,False,3,True,2,Artist,66,76,97,70,76,69,91,0.9154269915936788,77.66666666666667,Pass,Pass
+98,Thomas,White,thomas.white.98@gslingacademy.com,male,False,3,False,4,Real Estate Developer,72,89,57,34,79,72,88,0.8321718465908281,54.333333333333336,Pass,Pass
+99,Derrick,Figueroa,derrick.figueroa.99@gslingacademy.com,male,True,0,False,28,Lawyer,75,93,88,52,96,83,86,0.7215026565780638,71.66666666666667,Pass,Pass
+100,Kimberly,Ward,kimberly.ward.100@gslingacademy.com,female,False,0,False,5,Game Developer,99,89,83,68,99,93,98,0.8216340401393272,83.33333333333333,Pass,Pass
+101,Rhonda,Jones,rhonda.jones.101@gslingacademy.com,female,False,2,False,4,Artist,33,73,61,73,79,60,77,0.630343039912987,55.666666666666664,Pass,Pass
+102,Abigail,Perez,abigail.perez.102@gslingacademy.com,female,False,2,False,25,Software Engineer,43,80,99,30,81,98,65,0.6713563401611254,57.333333333333336,Pass,Pass
+103,James,Yang,james.yang.103@gslingacademy.com,male,False,5,False,29,Writer,47,87,94,74,73,90,99,0.7968822288072069,71.66666666666667,Pass,Pass
+104,Stephen,Patton,stephen.patton.104@gslingacademy.com,male,True,6,False,1,Artist,51,80,55,39,64,70,79,0.6971957285148946,48.333333333333336,Fail,Fail
+105,Emma,Wright,emma.wright.105@gslingacademy.com,female,False,7,False,2,Business Owner,32,60,41,98,87,78,99,0.9235858436395228,57.0,Pass,Pass
+106,Cynthia,Brown,cynthia.brown.106@gslingacademy.com,female,False,2,False,0,Real Estate Developer,33,97,37,42,62,95,77,0.956964765591187,37.333333333333336,Fail,Fail
+107,Erin,Kelley,erin.kelley.107@gslingacademy.com,female,False,3,False,16,Accountant,61,80,52,79,94,95,84,0.8257421623155311,64.0,Pass,Pass
+108,Benjamin,Morse,benjamin.morse.108@gslingacademy.com,male,False,3,True,31,Scientist,42,81,43,89,81,77,86,0.8304741856014339,58.0,Pass,Pass
+109,Alexandra,Gibson,alexandra.gibson.109@gslingacademy.com,female,False,1,False,4,Unknown,46,93,31,39,61,87,95,0.7861921665402157,38.666666666666664,Fail,Fail
+110,Phillip,Allen,phillip.allen.110@gslingacademy.com,male,False,5,True,13,Accountant,74,69,37,76,64,77,82,0.7457628270403687,62.333333333333336,Pass,Pass
+111,Joshua,Gonzalez,joshua.gonzalez.111@gslingacademy.com,male,False,4,False,24,Stock Investor,74,89,38,46,89,90,64,0.8824890409313721,52.666666666666664,Pass,Pass
+112,Erin,Jones,erin.jones.112@gslingacademy.com,female,True,9,False,2,Business Owner,92,54,52,36,50,54,76,0.8478453717058267,60.0,Pass,Pass
+113,Charles,Hayes,charles.hayes.113@gslingacademy.com,male,True,2,True,4,Business Owner,61,85,31,53,57,93,86,0.6757446544085244,48.333333333333336,Fail,Fail
+114,Kelsey,Brown,kelsey.brown.114@gslingacademy.com,female,False,1,False,22,Banker,88,75,50,33,61,76,81,0.7745214751564281,57.0,Pass,Pass
+115,Robert,Turner,robert.turner.115@gslingacademy.com,male,False,6,True,0,Business Owner,43,65,95,45,64,94,100,0.8600291283621662,61.0,Pass,Pass
+116,Robert,Hill,robert.hill.116@gslingacademy.com,male,False,2,False,24,Unknown,79,66,92,65,72,84,77,0.8973147913235137,78.66666666666667,Pass,Pass
+117,Alyssa,Ritter,alyssa.ritter.117@gslingacademy.com,female,False,6,False,1,Business Owner,33,71,55,63,54,97,95,0.7983043891249858,50.333333333333336,Pass,Pass
+118,Beth,Bell,beth.bell.118@gslingacademy.com,female,False,1,False,19,Unknown,54,96,89,75,74,63,75,0.9260536576932819,72.66666666666667,Pass,Pass
+119,Andrew,Dixon,andrew.dixon.119@gslingacademy.com,male,False,1,True,19,Software Engineer,85,73,67,82,60,63,93,0.6592923678248247,78.0,Pass,Pass
+120,Crystal,Walker,crystal.walker.120@gslingacademy.com,female,False,6,False,5,Business Owner,53,93,95,81,55,60,64,0.7196120148763817,76.33333333333333,Pass,Pass
+121,Jordan,Bennett,jordan.bennett.121@gslingacademy.com,female,True,0,False,13,Teacher,69,90,38,51,76,90,91,0.827667128149694,52.666666666666664,Pass,Pass
+122,Antonio,Caldwell,antonio.caldwell.122@gslingacademy.com,male,False,4,False,26,Doctor,43,92,95,97,97,88,75,0.8848981570996217,78.33333333333333,Pass,Pass
+123,Jacob,Reyes,jacob.reyes.123@gslingacademy.com,male,False,4,False,41,Doctor,68,94,74,91,85,86,85,0.6730851283799828,77.66666666666667,Pass,Pass
+124,Wendy,Lewis,wendy.lewis.124@gslingacademy.com,female,False,3,False,47,Doctor,37,100,70,98,91,96,89,0.6106820513912109,68.33333333333333,Pass,Pass
+125,Jennifer,Miller,jennifer.miller.125@gslingacademy.com,female,False,2,False,9,Unknown,43,62,80,45,81,72,71,0.6426616346368998,56.0,Pass,Pass
+126,Lisa,Ware,lisa.ware.126@gslingacademy.com,female,False,4,False,7,Unknown,72,95,54,50,60,89,71,0.7906670485952497,58.666666666666664,Pass,Pass
+127,Brian,Lee,brian.lee.127@gslingacademy.com,male,False,1,False,3,Game Developer,46,67,64,90,87,68,78,0.8811200213735624,66.66666666666667,Pass,Pass
+128,Mario,Taylor,mario.taylor.128@gslingacademy.com,male,False,4,True,14,Accountant,56,67,92,32,86,77,75,0.7577243703216654,60.0,Pass,Pass
+129,Amanda,Williamson,amanda.williamson.129@gslingacademy.com,female,False,4,False,26,Unknown,30,70,45,95,96,69,86,0.6649461152861251,56.666666666666664,Pass,Pass
+130,Michael,Miller,michael.miller.130@gslingacademy.com,male,False,6,True,27,Unknown,80,97,35,32,87,68,69,0.9322415689558932,49.0,Fail,Fail
+131,Amanda,Vasquez,amanda.vasquez.131@gslingacademy.com,female,True,5,False,25,Stock Investor,87,73,59,39,63,84,87,0.8282842723040925,61.666666666666664,Pass,Pass
+132,Chelsea,Obrien,chelsea.obrien.132@gslingacademy.com,female,True,4,False,16,Banker,90,82,70,57,67,92,69,0.9882112417675509,72.33333333333333,Pass,Pass
+133,Tina,Perkins,tina.perkins.133@gslingacademy.com,female,False,4,False,27,Software Engineer,86,63,93,54,99,69,79,0.6134221093534261,77.66666666666667,Pass,Pass
+134,Cory,Perez,cory.perez.134@gslingacademy.com,male,True,6,False,0,Business Owner,84,52,65,67,85,93,78,0.6980372088569717,72.0,Pass,Pass
+135,Christopher,Jenkins,christopher.jenkins.135@gslingacademy.com,male,False,1,False,3,Designer,79,62,86,68,85,90,74,0.9785909728765185,77.66666666666667,Pass,Pass
+136,Joanne,Campos,joanne.campos.136@gslingacademy.com,female,False,2,False,6,Designer,52,83,64,52,83,85,86,0.9324741203291907,56.0,Pass,Pass
+137,David,Patel,david.patel.137@gslingacademy.com,male,False,2,False,12,Banker,51,65,64,92,81,96,76,0.9570461405174245,69.0,Pass,Pass
+138,Michelle,Hill,michelle.hill.138@gslingacademy.com,female,False,1,True,11,Banker,96,97,69,78,61,90,95,0.8793105414968583,81.0,Pass,Pass
+139,Jessica,Boyd,jessica.boyd.139@gslingacademy.com,female,False,4,False,23,Software Engineer,46,94,98,70,68,82,81,0.755590590670423,71.33333333333333,Pass,Pass
+140,Lawrence,Russell,lawrence.russell.140@gslingacademy.com,male,False,2,False,23,Doctor,44,71,81,62,97,93,78,0.990638273191889,62.333333333333336,Pass,Pass
+141,James,Singh,james.singh.141@gslingacademy.com,male,False,0,False,16,Software Engineer,68,69,72,95,77,67,93,0.6370811953322605,78.33333333333333,Pass,Pass
+142,Marc,Villanueva,marc.villanueva.142@gslingacademy.com,male,True,2,True,3,Artist,45,85,60,67,98,63,100,0.7658181342695363,57.333333333333336,Pass,Pass
+143,Cathy,Wilson,cathy.wilson.143@gslingacademy.com,female,False,1,False,29,Lawyer,64,99,53,48,60,97,100,0.8751878624043328,55.0,Pass,Pass
+144,Adam,Mitchell,adam.mitchell.144@gslingacademy.com,male,False,3,True,18,Software Engineer,97,68,44,86,80,80,75,0.8568237744856348,75.66666666666667,Pass,Pass
+145,Sherry,Phillips,sherry.phillips.145@gslingacademy.com,female,False,0,False,3,Game Developer,62,79,65,33,86,72,88,0.6158568278878958,53.333333333333336,Pass,Pass
+146,Victor,Jones,victor.jones.146@gslingacademy.com,male,False,3,False,6,Real Estate Developer,96,72,87,35,100,98,92,0.7018609049922111,72.66666666666667,Pass,Pass
+147,Mark,Young,mark.young.147@gslingacademy.com,male,False,8,False,2,Business Owner,40,97,97,66,68,58,78,0.9669509539892042,67.66666666666667,Pass,Pass
+148,Matthew,Jackson,matthew.jackson.148@gslingacademy.com,male,False,0,False,34,Lawyer,52,90,80,50,96,87,74,0.741378841460308,60.666666666666664,Pass,Pass
+149,Tanya,Nichols,tanya.nichols.149@gslingacademy.com,female,False,4,True,22,Unknown,69,91,55,39,94,75,74,0.878797057928435,54.333333333333336,Pass,Pass
+150,Julie,Gray,julie.gray.150@gslingacademy.com,female,True,5,False,4,Business Owner,59,72,95,63,82,71,93,0.8785910911332551,72.33333333333333,Pass,Pass
+151,Courtney,Perry,courtney.perry.151@gslingacademy.com,female,False,3,False,3,Unknown,83,92,49,58,73,61,60,0.700139211776396,63.333333333333336,Pass,Pass
+152,Stephen,Rodriguez,stephen.rodriguez.152@gslingacademy.com,male,True,10,False,2,Business Owner,78,57,94,46,50,98,83,0.918993087193137,72.66666666666667,Pass,Pass
+153,Elizabeth,Robinson,elizabeth.robinson.153@gslingacademy.com,female,False,5,False,18,Unknown,51,100,94,71,84,90,82,0.9465922533009767,72.0,Pass,Pass
+154,William,Graves,william.graves.154@gslingacademy.com,male,False,0,False,8,Real Estate Developer,97,67,96,84,65,68,81,0.7613560582126653,92.33333333333333,Pass,Pass
+155,Nancy,Moore,nancy.moore.155@gslingacademy.com,female,False,1,False,33,Software Engineer,54,73,63,70,73,81,98,0.9291194318899889,62.333333333333336,Pass,Pass
+156,Matthew,Newman,matthew.newman.156@gslingacademy.com,male,False,0,True,13,Unknown,33,71,35,48,80,92,65,0.6853389961098506,38.666666666666664,Fail,Fail
+157,Anita,Moore,anita.moore.157@gslingacademy.com,female,False,0,True,17,Unknown,81,99,52,63,76,64,95,0.9245612799746519,65.33333333333333,Pass,Pass
+158,Brian,Sanchez,brian.sanchez.158@gslingacademy.com,male,True,8,False,1,Business Owner,70,54,40,86,58,69,96,0.8663533251501889,65.33333333333333,Pass,Pass
+159,Dennis,Phillips,dennis.phillips.159@gslingacademy.com,male,True,7,True,3,Business Owner,93,64,90,89,62,72,65,0.7863169078153411,90.66666666666667,Pass,Pass
+160,Michael,Rivas,michael.rivas.160@gslingacademy.com,male,True,4,True,33,Unknown,81,66,55,67,65,76,79,0.9764781779283074,67.66666666666667,Pass,Pass
+161,Ryan,Smith,ryan.smith.161@gslingacademy.com,male,False,1,False,12,Unknown,59,64,57,93,76,72,87,0.9877976298219422,69.66666666666667,Pass,Pass
+162,Anthony,Sullivan,anthony.sullivan.162@gslingacademy.com,male,True,3,False,24,Construction Engineer,69,66,97,33,65,76,72,0.7972787278070088,66.33333333333333,Pass,Pass
+163,Troy,Shepherd,troy.shepherd.163@gslingacademy.com,male,False,4,False,33,Construction Engineer,61,88,78,74,93,97,91,0.9393205702567594,71.0,Pass,Pass
+164,Nicholas,Clayton,nicholas.clayton.164@gslingacademy.com,male,False,1,True,44,Doctor,48,100,62,33,95,97,93,0.6945413686189006,47.666666666666664,Fail,Fail
+165,Denise,Schneider,denise.schneider.165@gslingacademy.com,female,False,1,False,15,Teacher,47,72,60,97,90,80,88,0.981564961895757,68.0,Pass,Pass
+166,Lisa,Silva,lisa.silva.166@gslingacademy.com,female,False,2,False,5,Game Developer,71,81,68,59,77,80,73,0.8895316392574412,66.0,Pass,Pass
+167,Laura,Reilly,laura.reilly.167@gslingacademy.com,female,True,7,False,5,Business Owner,50,76,40,63,64,81,61,0.8595764352795923,51.0,Pass,Pass
+168,Amy,Peterson,amy.peterson.168@gslingacademy.com,female,False,5,False,22,Unknown,87,94,61,65,69,92,76,0.9334887724356252,71.0,Pass,Pass
+169,Fernando,Sexton,fernando.sexton.169@gslingacademy.com,male,False,1,False,9,Unknown,45,96,42,61,71,97,66,0.7546143617318566,49.333333333333336,Fail,Fail
+170,Evan,Christian,evan.christian.170@gslingacademy.com,male,False,4,True,34,Software Engineer,77,62,79,79,73,84,99,0.9496983850727939,78.33333333333333,Pass,Pass
+171,Rebecca,Norris,rebecca.norris.171@gslingacademy.com,female,False,1,False,34,Lawyer,60,98,66,45,65,98,71,0.9352134644019502,57.0,Pass,Pass
+172,Erica,Marks,erica.marks.172@gslingacademy.com,female,False,4,False,25,Stock Investor,73,87,64,62,74,64,81,0.9035201072693977,66.33333333333333,Pass,Pass
+173,Rhonda,Webster,rhonda.webster.173@gslingacademy.com,female,False,5,True,31,Accountant,98,66,76,98,68,83,79,0.692787325668029,90.66666666666667,Pass,Pass
+174,John,Bennett,john.bennett.174@gslingacademy.com,male,False,1,False,33,Lawyer,59,96,61,90,77,97,81,0.6842624515716083,70.0,Pass,Pass
+175,Amanda,Murphy,amanda.murphy.175@gslingacademy.com,female,False,10,True,3,Business Owner,45,100,87,46,57,81,81,0.8282124810364124,59.333333333333336,Pass,Pass
+176,Jeremy,Barnes,jeremy.barnes.176@gslingacademy.com,male,False,2,False,20,Unknown,59,100,62,73,84,78,90,0.8285374274307096,64.66666666666667,Pass,Pass
+177,John,Brown,john.brown.177@gslingacademy.com,male,False,3,False,15,Accountant,50,92,70,31,95,90,83,0.6383185599580986,50.333333333333336,Pass,Pass
+178,Traci,Boyd,traci.boyd.178@gslingacademy.com,female,False,3,False,26,Banker,91,94,34,98,85,91,61,0.6291110475842575,74.33333333333333,Pass,Pass
+179,Elizabeth,Butler,elizabeth.butler.179@gslingacademy.com,female,False,5,False,35,Software Engineer,74,99,55,88,95,98,89,0.6517796402239024,72.33333333333333,Pass,Pass
+180,Alex,Clark,alex.clark.180@gslingacademy.com,male,False,4,False,12,Construction Engineer,95,73,41,56,97,66,79,0.7144393717181224,64.0,Pass,Pass
+181,Christopher,Wolfe,christopher.wolfe.181@gslingacademy.com,male,False,2,True,5,Unknown,85,69,63,43,72,80,93,0.9301641218358975,63.666666666666664,Pass,Pass
+182,Jason,Bell,jason.bell.182@gslingacademy.com,male,False,1,False,31,Lawyer,75,99,45,84,100,86,62,0.8798942823853939,68.0,Pass,Pass
+183,Victoria,Donaldson,victoria.donaldson.183@gslingacademy.com,female,False,3,True,28,Unknown,94,90,64,38,91,93,85,0.8526646985492309,65.33333333333333,Pass,Pass
+184,Logan,Cox,logan.cox.184@gslingacademy.com,male,False,8,True,5,Business Owner,56,79,77,57,91,88,77,0.7461175091554364,63.333333333333336,Pass,Pass
+185,Rachel,Hill,rachel.hill.185@gslingacademy.com,female,False,1,False,33,Software Engineer,51,84,30,67,81,69,95,0.600233559440127,49.333333333333336,Fail,Fail
+186,Jenny,Lloyd,jenny.lloyd.186@gslingacademy.com,female,False,3,False,2,Artist,92,78,66,90,100,88,85,0.6690425344766866,82.66666666666667,Pass,Pass
+187,Joan,Cohen,joan.cohen.187@gslingacademy.com,female,False,5,True,9,Real Estate Developer,95,99,60,80,65,84,80,0.6343831643252174,78.33333333333333,Pass,Pass
+188,Kimberly,Lopez,kimberly.lopez.188@gslingacademy.com,female,True,2,True,0,Business Owner,71,62,81,32,54,76,76,0.7882674172791629,61.333333333333336,Pass,Pass
+189,Steven,Walker,steven.walker.189@gslingacademy.com,male,False,5,False,26,Unknown,70,77,66,75,100,89,67,0.8990741889360381,70.33333333333333,Pass,Pass
+190,Sonia,Bowers,sonia.bowers.190@gslingacademy.com,female,False,5,False,30,Scientist,45,79,41,39,89,99,87,0.6126451985092934,41.666666666666664,Fail,Fail
+191,Penny,Perez,penny.perez.191@gslingacademy.com,female,False,7,False,1,Game Developer,98,82,83,89,92,90,60,0.9860149587463087,90.0,Pass,Pass
+192,Mike,Harris,mike.harris.192@gslingacademy.com,male,False,1,True,26,Software Engineer,72,66,42,33,88,61,85,0.8717851024204756,49.0,Fail,Fail
+193,Vanessa,Sweeney,vanessa.sweeney.193@gslingacademy.com,female,False,2,False,2,Game Developer,75,90,95,62,96,71,80,0.725863947863735,77.33333333333333,Pass,Pass
+194,Adam,Edwards,adam.edwards.194@gslingacademy.com,male,False,5,False,9,Stock Investor,99,94,37,83,68,66,69,0.9224406495532359,73.0,Pass,Pass
+195,Angelica,Johnson,angelica.johnson.195@gslingacademy.com,female,False,2,False,30,Scientist,61,64,32,40,82,70,94,0.8010092536181486,44.333333333333336,Fail,Fail
+196,Tiffany,Hernandez,tiffany.hernandez.196@gslingacademy.com,female,False,3,False,24,Stock Investor,53,73,57,80,65,85,67,0.7067880294823159,63.333333333333336,Pass,Pass
+197,Mark,Myers,mark.myers.197@gslingacademy.com,male,False,4,False,21,Software Engineer,37,69,41,34,84,83,64,0.9771229565492334,37.333333333333336,Fail,Fail
+198,Erica,Cochran,erica.cochran.198@gslingacademy.com,female,False,2,False,14,Teacher,67,90,30,79,83,91,67,0.6542709881534168,58.666666666666664,Pass,Pass
+199,Karen,Watson,karen.watson.199@gslingacademy.com,female,False,1,False,24,Software Engineer,65,72,85,63,91,61,94,0.9253466534487391,71.0,Pass,Pass
+200,Kathryn,Frazier,kathryn.frazier.200@gslingacademy.com,female,False,3,False,34,Lawyer,74,88,63,81,60,81,78,0.8259647798944798,72.66666666666667,Pass,Pass
+201,Anthony,Jackson,anthony.jackson.201@gslingacademy.com,male,False,1,True,34,Accountant,32,81,79,99,60,79,96,0.7904388810522113,70.0,Pass,Pass
+202,Jordan,Perez,jordan.perez.202@gslingacademy.com,male,False,6,True,27,Software Engineer,75,73,44,36,93,80,100,0.7871937246436095,51.666666666666664,Pass,Pass
+203,Jennifer,Burgess,jennifer.burgess.203@gslingacademy.com,female,False,3,False,16,Accountant,62,62,36,44,37,80,71,0.7298898578362415,47.333333333333336,Fail,Fail
+204,Christina,Davis,christina.davis.204@gslingacademy.com,female,False,1,True,21,Accountant,76,87,82,41,46,67,96,0.6711222493223199,66.33333333333333,Pass,Pass
+205,April,Ryan,april.ryan.205@gslingacademy.com,female,False,1,False,1,Artist,36,95,82,35,82,86,98,0.9334045215296325,51.0,Pass,Pass
+206,Maxwell,Davis,maxwell.davis.206@gslingacademy.com,male,False,3,False,17,Software Engineer,56,78,93,97,90,95,79,0.7706882256108134,82.0,Pass,Pass
+207,Matthew,Guzman,matthew.guzman.207@gslingacademy.com,male,False,5,False,0,Unknown,94,86,67,71,97,77,92,0.9037361737456522,77.33333333333333,Pass,Pass
+208,Robert,Mayer,robert.mayer.208@gslingacademy.com,male,False,3,True,12,Accountant,41,73,67,67,62,68,99,0.7433821997461416,58.333333333333336,Pass,Pass
+209,Amanda,Willis,amanda.willis.209@gslingacademy.com,female,False,2,False,22,Banker,90,83,55,73,86,95,76,0.753844513077991,72.66666666666667,Pass,Pass
+210,Michele,Thomas,michele.thomas.210@gslingacademy.com,female,False,1,True,14,Teacher,70,80,99,58,60,84,86,0.6439858322512787,75.66666666666667,Pass,Pass
+211,Tim,Turner,tim.turner.211@gslingacademy.com,male,False,0,False,41,Doctor,30,88,93,90,94,87,96,0.8825292543418839,71.0,Pass,Pass
+212,Joe,Strickland,joe.strickland.212@gslingacademy.com,male,False,4,False,32,Construction Engineer,77,73,59,38,84,60,71,0.875029801876674,58.0,Pass,Pass
+213,Trevor,Cruz,trevor.cruz.213@gslingacademy.com,male,True,1,False,4,Business Owner,32,58,80,98,93,89,68,0.8357706957945394,70.0,Pass,Pass
+214,Melissa,Roberts,melissa.roberts.214@gslingacademy.com,female,False,1,False,22,Doctor,60,71,77,96,95,64,64,0.7291171752076673,77.66666666666667,Pass,Pass
+215,Tammy,Miller,tammy.miller.215@gslingacademy.com,female,False,3,False,17,Banker,53,62,80,64,73,98,91,0.7896260416937844,65.66666666666667,Pass,Pass
+216,Chad,Morgan,chad.morgan.216@gslingacademy.com,male,False,2,False,2,Artist,80,90,80,71,94,83,78,0.8366050977414387,77.0,Pass,Pass
+217,Samantha,Maldonado,samantha.maldonado.217@gslingacademy.com,female,False,4,False,33,Banker,42,71,55,96,90,76,97,0.9394851449133681,64.33333333333333,Pass,Pass
+218,Marie,Martin,marie.martin.218@gslingacademy.com,female,False,5,False,29,Banker,62,88,59,65,76,94,97,0.6609600861246397,62.0,Pass,Pass
+219,Theresa,Tucker,theresa.tucker.219@gslingacademy.com,female,True,1,False,27,Unknown,56,71,35,44,96,70,63,0.6458467845058277,45.0,Fail,Fail
+220,Joseph,Morris,joseph.morris.220@gslingacademy.com,male,False,6,True,34,Banker,63,88,44,46,68,92,72,0.9947390443544162,51.0,Pass,Pass
+221,Charles,Parker,charles.parker.221@gslingacademy.com,male,False,3,False,2,Real Estate Developer,87,76,78,65,75,66,84,0.8259693269774477,76.66666666666667,Pass,Pass
+222,Rachel,Alvarez,rachel.alvarez.222@gslingacademy.com,female,False,3,False,22,Software Engineer,89,87,30,90,84,90,74,0.9970149720786882,69.66666666666667,Pass,Pass
+223,Charles,Robertson,charles.robertson.223@gslingacademy.com,male,False,7,False,33,Software Engineer,59,61,63,30,66,90,99,0.6573060296006331,50.666666666666664,Pass,Pass
+224,Steven,York,steven.york.224@gslingacademy.com,male,False,5,False,17,Designer,72,72,34,87,78,93,72,0.9848178149004034,64.33333333333333,Pass,Pass
+225,Robert,Dougherty,robert.dougherty.225@gslingacademy.com,male,False,7,False,4,Business Owner,77,55,75,61,66,50,99,0.7812020412530265,71.0,Pass,Pass
+226,Vanessa,Wheeler,vanessa.wheeler.226@gslingacademy.com,female,False,7,True,3,Business Owner,47,78,74,63,71,96,87,0.9775546872259563,61.333333333333336,Pass,Pass
+227,Emily,Mcclure,emily.mcclure.227@gslingacademy.com,female,False,7,False,3,Business Owner,73,76,74,95,97,83,85,0.7750315759031181,80.66666666666667,Pass,Pass
+228,Angela,Thomas,angela.thomas.228@gslingacademy.com,female,False,7,True,17,Software Engineer,49,78,41,79,77,91,96,0.6025503390249968,56.333333333333336,Pass,Pass
+229,Roberto,Evans,roberto.evans.229@gslingacademy.com,male,False,3,False,6,Real Estate Developer,87,95,69,43,89,85,80,0.8931102524836332,66.33333333333333,Pass,Pass
+230,Christopher,Perez,christopher.perez.230@gslingacademy.com,male,False,7,False,9,Unknown,64,64,38,34,67,94,68,0.9462444326635441,45.333333333333336,Fail,Fail
+231,William,Torres,william.torres.231@gslingacademy.com,male,True,2,False,35,Software Engineer,72,91,99,75,100,87,89,0.656169899847573,82.0,Pass,Pass
+232,Lisa,Gardner,lisa.gardner.232@gslingacademy.com,female,False,3,False,17,Software Engineer,73,88,82,90,86,92,94,0.865988797280836,81.66666666666667,Pass,Pass
+233,Catherine,Owens,catherine.owens.233@gslingacademy.com,female,False,1,False,7,Government Officer,97,92,48,83,92,99,85,0.8870293988368136,76.0,Pass,Pass
+234,Keith,Summers,keith.summers.234@gslingacademy.com,male,False,5,False,16,Designer,77,88,75,83,90,90,71,0.7345433492244071,78.33333333333333,Pass,Pass
+235,Linda,Adams,linda.adams.235@gslingacademy.com,female,False,1,False,20,Software Engineer,94,67,91,83,82,75,84,0.8992712990284618,89.33333333333333,Pass,Pass
+236,Michael,Wright,michael.wright.236@gslingacademy.com,male,True,7,False,0,Business Owner,37,89,60,46,72,74,94,0.7341998387250496,47.666666666666664,Fail,Fail
+237,Kyle,James,kyle.james.237@gslingacademy.com,male,False,2,False,27,Lawyer,63,82,77,70,85,84,73,0.9581865071783277,70.0,Pass,Pass
+238,Christopher,Cook,christopher.cook.238@gslingacademy.com,male,False,0,False,24,Construction Engineer,93,80,39,69,63,72,75,0.7790191817309511,67.0,Pass,Pass
+239,John,Conley,john.conley.239@gslingacademy.com,male,False,2,False,30,Unknown,34,74,53,85,81,76,91,0.7208991885872016,57.333333333333336,Pass,Pass
+240,David,Barnett,david.barnett.240@gslingacademy.com,male,False,6,False,20,Software Engineer,92,72,98,89,70,93,67,0.7462670956897868,93.0,Pass,Pass
+241,Peter,Garner,peter.garner.241@gslingacademy.com,male,False,0,False,27,Software Engineer,48,81,43,63,100,92,87,0.6872279306719371,51.333333333333336,Pass,Pass
+242,Douglas,Stewart,douglas.stewart.242@gslingacademy.com,male,False,6,False,2,Business Owner,58,62,52,43,63,61,85,0.6479327446663621,51.0,Pass,Pass
+243,Heidi,Jones,heidi.jones.243@gslingacademy.com,female,False,6,False,16,Banker,69,95,52,83,78,82,86,0.7268080991447144,68.0,Pass,Pass
+244,Jeremy,Daniels,jeremy.daniels.244@gslingacademy.com,male,True,1,False,27,Banker,83,78,32,48,94,92,65,0.668216885185876,54.333333333333336,Pass,Pass
+245,Dustin,Dodson,dustin.dodson.245@gslingacademy.com,male,False,4,True,24,Accountant,64,62,73,70,74,68,69,0.6608286461299618,69.0,Pass,Pass
+246,Christopher,Cohen,christopher.cohen.246@gslingacademy.com,male,False,4,False,23,Accountant,33,64,72,86,30,78,88,0.837758660922884,63.666666666666664,Pass,Pass
+247,Willie,Ellis,willie.ellis.247@gslingacademy.com,male,False,1,False,15,Government Officer,88,91,48,42,78,71,93,0.6782713066001366,59.333333333333336,Pass,Pass
+248,Robert,Hawkins,robert.hawkins.248@gslingacademy.com,male,False,3,False,25,Stock Investor,83,81,68,54,99,92,79,0.8531092191315814,68.33333333333333,Pass,Pass
+249,Stacy,Jordan,stacy.jordan.249@gslingacademy.com,female,False,2,False,32,Software Engineer,42,84,46,66,62,80,83,0.858223070845608,51.333333333333336,Pass,Pass
+250,Robert,Swanson,robert.swanson.250@gslingacademy.com,male,False,3,False,35,Lawyer,38,88,78,84,92,87,97,0.7360958535667323,66.66666666666667,Pass,Pass
+251,Holly,Henderson,holly.henderson.251@gslingacademy.com,female,False,3,False,3,Artist,33,100,89,86,85,96,87,0.9435529920302935,69.33333333333333,Pass,Pass
+252,Debra,Valdez,debra.valdez.252@gslingacademy.com,female,False,1,False,28,Designer,75,63,79,54,83,74,94,0.9265564134358834,69.33333333333333,Pass,Pass
+253,Vincent,Robertson,vincent.robertson.253@gslingacademy.com,male,False,1,False,3,Game Developer,32,80,42,51,91,67,84,0.9551527795142063,41.666666666666664,Fail,Fail
+254,Karen,Spencer,karen.spencer.254@gslingacademy.com,female,False,0,False,21,Accountant,77,72,37,72,41,90,78,0.6156167184136164,62.0,Pass,Pass
+255,Nathan,Riley,nathan.riley.255@gslingacademy.com,male,False,3,False,35,Unknown,36,85,69,81,99,86,93,0.6655813002513181,62.0,Pass,Pass
+256,Andrea,Sutton,andrea.sutton.256@gslingacademy.com,female,False,7,True,35,Software Engineer,98,87,72,79,93,87,100,0.7006274154828613,83.0,Pass,Pass
+257,Tracey,Turner,tracey.turner.257@gslingacademy.com,female,False,7,True,14,Accountant,50,95,53,39,73,75,93,0.7226485063887075,47.333333333333336,Fail,Fail
+258,Tammy,Olsen,tammy.olsen.258@gslingacademy.com,female,True,7,False,1,Business Owner,30,56,89,89,62,74,61,0.7319506775477689,69.33333333333333,Pass,Pass
+259,Sheila,Wilkinson,sheila.wilkinson.259@gslingacademy.com,female,False,9,True,0,Business Owner,42,71,56,53,80,84,65,0.8135038865364508,50.333333333333336,Pass,Pass
+260,Nathan,Padilla,nathan.padilla.260@gslingacademy.com,male,False,2,False,12,Construction Engineer,92,65,44,50,76,95,62,0.6688896782073203,62.0,Pass,Pass
+261,Sarah,Santiago,sarah.santiago.261@gslingacademy.com,female,False,3,False,35,Software Engineer,87,91,67,70,90,96,90,0.9590053406050699,74.66666666666667,Pass,Pass
+262,Christopher,Cruz,christopher.cruz.262@gslingacademy.com,male,False,4,False,2,Artist,54,93,67,53,76,88,88,0.8903141380902715,58.0,Pass,Pass
+263,Nicholas,Sanders,nicholas.sanders.263@gslingacademy.com,male,True,2,False,16,Unknown,91,68,98,57,81,67,67,0.9622101716039166,82.0,Pass,Pass
+264,Jessica,Waters,jessica.waters.264@gslingacademy.com,female,False,3,False,31,Lawyer,32,96,32,55,80,97,80,0.6405164299852485,39.666666666666664,Fail,Fail
+265,James,Miller,james.miller.265@gslingacademy.com,male,False,5,False,4,Business Owner,39,66,84,72,60,88,74,0.8647968385813757,65.0,Pass,Pass
+266,Adam,Kane,adam.kane.266@gslingacademy.com,male,False,3,False,19,Unknown,90,94,62,43,79,86,63,0.9444832221453592,65.0,Pass,Pass
+267,Patricia,Gonzalez,patricia.gonzalez.267@gslingacademy.com,female,False,3,True,15,Banker,47,86,31,70,80,99,76,0.6590935593362718,49.333333333333336,Fail,Fail
+268,Whitney,Holmes,whitney.holmes.268@gslingacademy.com,female,False,1,False,30,Doctor,35,68,76,74,91,68,65,0.6672669136973758,61.666666666666664,Pass,Pass
+269,Rachel,Hamilton,rachel.hamilton.269@gslingacademy.com,female,False,7,False,17,Banker,67,64,86,73,84,92,99,0.7412416452418384,75.33333333333333,Pass,Pass
+270,Melissa,Marshall,melissa.marshall.270@gslingacademy.com,female,False,2,False,23,Software Engineer,74,68,45,99,80,81,60,0.9431788149408112,72.66666666666667,Pass,Pass
+271,Jacob,Henderson,jacob.henderson.271@gslingacademy.com,male,False,1,False,3,Business Owner,63,71,41,38,94,71,77,0.7527300464706437,47.333333333333336,Fail,Fail
+272,Melissa,Huerta,melissa.huerta.272@gslingacademy.com,female,False,7,False,4,Business Owner,53,64,76,30,87,62,68,0.9229430596497336,53.0,Pass,Pass
+273,Kevin,Camacho,kevin.camacho.273@gslingacademy.com,male,False,0,False,25,Unknown,53,70,34,45,100,70,94,0.631110292011943,44.0,Fail,Fail
+274,Anthony,Martinez,anthony.martinez.274@gslingacademy.com,male,True,10,False,1,Business Owner,86,91,35,66,58,52,75,0.6998521290215384,62.333333333333336,Pass,Pass
+275,Randy,Rodriguez,randy.rodriguez.275@gslingacademy.com,male,False,1,False,24,Lawyer,73,89,63,98,67,92,82,0.8666460245067589,78.0,Pass,Pass
+276,Patrick,Vazquez,patrick.vazquez.276@gslingacademy.com,male,False,1,False,15,Software Engineer,87,92,54,40,73,68,70,0.82728267599914,60.333333333333336,Pass,Pass
+277,Kim,Flores,kim.flores.277@gslingacademy.com,female,True,7,False,1,Business Owner,63,73,61,46,84,92,94,0.6851183733183478,56.666666666666664,Pass,Pass
+278,Robert,Salazar,robert.salazar.278@gslingacademy.com,male,False,1,True,33,Lawyer,39,81,59,44,75,80,98,0.925959898395176,47.333333333333336,Fail,Fail
+279,Victoria,Vasquez,victoria.vasquez.279@gslingacademy.com,female,False,1,False,11,Designer,69,98,79,69,90,79,72,0.9291413145885264,72.33333333333333,Pass,Pass
+280,Ricardo,Macias,ricardo.macias.280@gslingacademy.com,male,False,3,False,10,Banker,47,60,76,70,91,84,98,0.6645389175856332,64.33333333333333,Pass,Pass
+281,Brandi,Bauer,brandi.bauer.281@gslingacademy.com,female,False,7,True,15,Software Engineer,92,88,78,58,69,75,97,0.6428538504185128,76.0,Pass,Pass
+282,Jorge,Roth,jorge.roth.282@gslingacademy.com,male,False,5,False,34,Scientist,87,95,83,99,89,64,91,0.7264159986680856,89.66666666666667,Pass,Pass
+283,Benjamin,Davis,benjamin.davis.283@gslingacademy.com,male,False,3,False,30,Lawyer,64,94,84,53,77,81,92,0.7442332156025893,67.0,Pass,Pass
+284,Nancy,Pierce,nancy.pierce.284@gslingacademy.com,female,True,4,True,4,Artist,66,85,75,55,76,95,85,0.7697370407171436,65.33333333333333,Pass,Pass
+285,Catherine,Weiss,catherine.weiss.285@gslingacademy.com,female,False,2,False,28,Stock Investor,49,77,41,33,69,88,100,0.7564834561665706,41.0,Fail,Fail
+286,Jacob,Perez,jacob.perez.286@gslingacademy.com,male,False,5,True,29,Doctor,32,96,88,84,91,67,68,0.922763621868857,68.0,Pass,Pass
+287,Penny,Zuniga,penny.zuniga.287@gslingacademy.com,female,False,7,True,30,Lawyer,34,97,68,70,83,88,94,0.7429305142297629,57.333333333333336,Pass,Pass
+288,Anthony,Cox,anthony.cox.288@gslingacademy.com,male,False,4,False,31,Unknown,78,95,67,39,61,98,77,0.8477304971132931,61.333333333333336,Pass,Pass
+289,Angela,Nelson,angela.nelson.289@gslingacademy.com,female,False,8,False,1,Business Owner,90,64,95,95,78,51,62,0.6742797469266805,93.33333333333333,Pass,Pass
+290,Lisa,White,lisa.white.290@gslingacademy.com,female,False,6,False,16,Software Engineer,43,70,76,56,87,90,86,0.6308509885553336,58.333333333333336,Pass,Pass
+291,Robin,Parker,robin.parker.291@gslingacademy.com,female,False,2,True,18,Teacher,31,93,74,63,74,94,64,0.8235503138375284,56.0,Pass,Pass
+292,Cynthia,Shields,cynthia.shields.292@gslingacademy.com,female,True,1,False,4,Game Developer,48,67,65,89,75,94,93,0.999938595405213,67.33333333333333,Pass,Pass
+293,Pamela,Wilkinson,pamela.wilkinson.293@gslingacademy.com,female,False,8,False,32,Accountant,38,88,70,34,36,96,86,0.8180270234457029,47.333333333333336,Fail,Fail
+294,Brenda,Nichols,brenda.nichols.294@gslingacademy.com,female,False,2,False,12,Banker,98,82,85,44,66,93,86,0.7097505650276632,75.66666666666667,Pass,Pass
+295,Laura,Rodriguez,laura.rodriguez.295@gslingacademy.com,female,True,6,False,5,Designer,66,92,56,59,70,94,81,0.8209743552272778,60.333333333333336,Pass,Pass
+296,Julie,Carey,julie.carey.296@gslingacademy.com,female,False,2,True,15,Government Officer,57,89,96,42,68,99,74,0.7933090413898741,65.0,Pass,Pass
+297,Barbara,Andrews,barbara.andrews.297@gslingacademy.com,female,False,3,False,31,Accountant,73,69,95,35,70,80,73,0.8874596807927271,67.66666666666667,Pass,Pass
+298,Tracy,Johnson,tracy.johnson.298@gslingacademy.com,male,False,2,False,2,Game Developer,53,74,58,86,65,90,97,0.7214540445031018,65.66666666666667,Pass,Pass
+299,Sarah,Oconnor,sarah.oconnor.299@gslingacademy.com,female,False,1,False,2,Unknown,73,92,88,78,84,63,64,0.9464192061283906,79.66666666666667,Pass,Pass
+300,Joseph,Landry,joseph.landry.300@gslingacademy.com,male,False,3,False,20,Software Engineer,99,60,81,37,87,90,76,0.8662233543999626,72.33333333333333,Pass,Pass
+301,Terry,Chen,terry.chen.301@gslingacademy.com,male,False,1,True,11,Stock Investor,71,82,68,45,78,60,81,0.7242154642117938,61.333333333333336,Pass,Pass
+302,Heather,Faulkner,heather.faulkner.302@gslingacademy.com,female,False,10,False,26,Banker,94,62,37,37,74,98,95,0.7769810666243415,56.0,Pass,Pass
+303,Wanda,Baxter,wanda.baxter.303@gslingacademy.com,female,False,3,False,22,Accountant,75,81,44,47,67,74,89,0.8727008331620217,55.333333333333336,Pass,Pass
+304,Amanda,Davis,amanda.davis.304@gslingacademy.com,female,False,1,True,12,Government Officer,44,69,67,79,90,76,60,0.8957602119049507,63.333333333333336,Pass,Pass
+305,Gina,Powell,gina.powell.305@gslingacademy.com,female,True,10,False,4,Business Owner,95,55,89,70,70,61,60,0.6376080688535488,84.66666666666667,Pass,Pass
+306,Sabrina,Hall,sabrina.hall.306@gslingacademy.com,female,False,3,False,34,Banker,75,60,39,31,62,78,91,0.8014852279450912,48.333333333333336,Fail,Fail
+307,Lauren,Miller,lauren.miller.307@gslingacademy.com,female,False,0,False,9,Teacher,45,70,82,74,62,70,75,0.6088227426780709,67.0,Pass,Pass
+308,Jessica,Diaz,jessica.diaz.308@gslingacademy.com,female,False,5,False,43,Doctor,48,96,49,44,100,90,89,0.7689398052681226,47.0,Fail,Fail
+309,Ashley,Garcia,ashley.garcia.309@gslingacademy.com,female,False,2,False,1,Real Estate Developer,57,87,70,94,61,61,76,0.9495750214567035,73.66666666666667,Pass,Pass
+310,Miranda,Johnson,miranda.johnson.310@gslingacademy.com,female,False,2,False,19,Software Engineer,58,64,94,73,95,77,88,0.771069435907107,75.0,Pass,Pass
+311,Tracy,Johnston,tracy.johnston.311@gslingacademy.com,female,True,4,False,2,Business Owner,47,55,66,93,75,79,96,0.7477687681419106,68.66666666666667,Pass,Pass
+312,Erik,Butler,erik.butler.312@gslingacademy.com,male,False,1,False,34,Scientist,48,90,36,60,93,87,70,0.6812005860195984,48.0,Fail,Fail
+313,Tiffany,Jones,tiffany.jones.313@gslingacademy.com,female,False,4,True,31,Scientist,41,98,71,51,81,69,90,0.6162119153630723,54.333333333333336,Pass,Pass
+314,Brandy,Campbell,brandy.campbell.314@gslingacademy.com,female,False,4,False,11,Teacher,44,85,44,75,92,70,96,0.7123170343888297,54.333333333333336,Pass,Pass
+315,Joel,Hicks,joel.hicks.315@gslingacademy.com,male,False,2,False,35,Unknown,81,87,58,72,91,91,99,0.8741909260673562,70.33333333333333,Pass,Pass
+316,John,Miller,john.miller.316@gslingacademy.com,male,False,4,False,20,Software Engineer,97,93,47,88,79,65,74,0.8342497917241068,77.33333333333333,Pass,Pass
+317,Nancy,Jones,nancy.jones.317@gslingacademy.com,female,True,0,False,22,Unknown,64,60,97,48,90,68,100,0.6162034360473616,69.66666666666667,Pass,Pass
+318,Jody,Mueller,jody.mueller.318@gslingacademy.com,female,False,3,False,2,Game Developer,49,99,82,64,89,78,87,0.6451449005020539,65.0,Pass,Pass
+319,Steven,Fox,steven.fox.319@gslingacademy.com,male,False,7,False,1,Business Owner,50,88,76,63,77,71,61,0.8952785352792567,63.0,Pass,Pass
+320,Taylor,Klein,taylor.klein.320@gslingacademy.com,female,False,4,False,34,Software Engineer,81,84,86,56,89,83,93,0.8693099909581361,74.33333333333333,Pass,Pass
+321,David,Barron,david.barron.321@gslingacademy.com,male,True,6,False,17,Software Engineer,85,75,76,99,97,89,88,0.8957116355132919,86.66666666666667,Pass,Pass
+322,Kevin,Thompson,kevin.thompson.322@gslingacademy.com,male,False,6,False,34,Doctor,43,83,34,95,94,91,69,0.8768985842540482,57.333333333333336,Pass,Pass
+323,Andrea,Walters,andrea.walters.323@gslingacademy.com,female,True,5,False,25,Unknown,71,76,42,34,81,70,65,0.6521083209243832,49.0,Fail,Fail
+324,David,Wright,david.wright.324@gslingacademy.com,male,False,3,False,8,Unknown,94,81,42,81,79,65,86,0.8363853224397756,72.33333333333333,Pass,Pass
+325,Anthony,Oconnor,anthony.oconnor.325@gslingacademy.com,male,False,3,False,4,Unknown,89,69,50,40,79,93,74,0.6528448938268727,59.666666666666664,Pass,Pass
+326,Laura,Miller,laura.miller.326@gslingacademy.com,female,False,1,True,26,Lawyer,84,92,55,45,74,85,86,0.8792805686844354,61.333333333333336,Pass,Pass
+327,Steven,Barrett,steven.barrett.327@gslingacademy.com,male,False,1,False,13,Writer,67,91,57,38,70,99,70,0.6911055213068169,54.0,Pass,Pass
+328,Miranda,Ruiz,miranda.ruiz.328@gslingacademy.com,female,False,1,True,4,Government Officer,91,77,37,65,76,99,82,0.6992419516108165,64.33333333333333,Pass,Pass
+329,Matthew,Anderson,matthew.anderson.329@gslingacademy.com,male,False,2,False,27,Lawyer,34,88,50,48,66,82,60,0.8359748209902964,44.0,Fail,Fail
+330,Kenneth,Flores,kenneth.flores.330@gslingacademy.com,male,False,5,False,32,Unknown,76,91,42,97,80,65,94,0.7951062527777436,71.66666666666667,Pass,Pass
+331,Sydney,Johnson,sydney.johnson.331@gslingacademy.com,female,False,1,False,25,Software Engineer,74,65,92,52,88,85,60,0.6930968760500628,72.66666666666667,Pass,Pass
+332,Carla,Lewis,carla.lewis.332@gslingacademy.com,female,False,1,False,13,Designer,65,72,85,81,78,88,74,0.7334633216125618,77.0,Pass,Pass
+333,Jeffrey,Shannon,jeffrey.shannon.333@gslingacademy.com,male,False,1,False,31,Construction Engineer,42,100,80,72,80,78,96,0.7886925907716812,64.66666666666667,Pass,Pass
+334,Angela,Park,angela.park.334@gslingacademy.com,female,False,3,False,8,Teacher,32,99,51,56,98,86,73,0.6916946831406439,46.333333333333336,Fail,Fail
+335,Brandon,Smith,brandon.smith.335@gslingacademy.com,male,True,9,False,0,Business Owner,79,99,51,41,97,60,84,0.7301651374327299,57.0,Pass,Pass
+336,Kenneth,Moody,kenneth.moody.336@gslingacademy.com,male,False,7,False,6,Government Officer,45,95,94,71,74,69,63,0.7833706494828359,70.0,Pass,Pass
+337,Scott,Hughes,scott.hughes.337@gslingacademy.com,male,False,2,False,7,Government Officer,49,81,81,47,97,83,74,0.6109127369943571,59.0,Pass,Pass
+338,Cody,Jimenez,cody.jimenez.338@gslingacademy.com,male,False,1,False,32,Lawyer,73,89,44,99,67,92,75,0.697120010319793,72.0,Pass,Pass
+339,Allen,Farmer,allen.farmer.339@gslingacademy.com,male,False,5,True,30,Software Engineer,49,70,50,35,69,62,100,0.9496749487036776,44.666666666666664,Fail,Fail
+340,James,Young,james.young.340@gslingacademy.com,male,False,9,False,4,Business Owner,80,98,63,41,84,83,100,0.8855136601047928,61.333333333333336,Pass,Pass
+341,Laura,Dawson,laura.dawson.341@gslingacademy.com,female,False,5,False,15,Government Officer,32,75,37,52,71,90,75,0.697271642534952,40.333333333333336,Fail,Fail
+342,Donald,Carson,donald.carson.342@gslingacademy.com,male,False,2,False,2,Game Developer,56,83,57,55,72,77,61,0.9433765796187361,56.0,Pass,Pass
+343,Wayne,Lane,wayne.lane.343@gslingacademy.com,male,False,8,True,32,Lawyer,87,95,49,60,71,83,96,0.8747805716675914,65.33333333333333,Pass,Pass
+344,Robert,Johnson,robert.johnson.344@gslingacademy.com,male,False,2,False,24,Construction Engineer,88,72,45,67,93,79,64,0.8389312793117752,66.66666666666667,Pass,Pass
+345,Melissa,Le,melissa.le.345@gslingacademy.com,female,False,1,False,18,Teacher,92,69,40,38,90,88,95,0.8128193363707171,56.666666666666664,Pass,Pass
+346,David,Rice,david.rice.346@gslingacademy.com,male,True,10,False,5,Business Owner,34,52,79,92,54,59,85,0.7167144846143383,68.33333333333333,Pass,Pass
+347,Dawn,Gomez,dawn.gomez.347@gslingacademy.com,female,True,3,False,24,Banker,35,74,68,97,100,95,68,0.6655178356786767,66.66666666666667,Pass,Pass
+348,Ricky,Nichols,ricky.nichols.348@gslingacademy.com,male,False,1,False,16,Designer,94,90,53,45,74,82,86,0.6517131484527992,64.0,Pass,Pass
+349,Henry,Pitts,henry.pitts.349@gslingacademy.com,male,False,1,False,15,Writer,90,81,90,59,86,91,80,0.8934397753670729,79.66666666666667,Pass,Pass
+350,Christopher,Price,christopher.price.350@gslingacademy.com,male,False,3,False,26,Software Engineer,39,88,93,53,62,66,96,0.7084585246491166,61.666666666666664,Pass,Pass
+351,Aimee,Adams,aimee.adams.351@gslingacademy.com,female,False,3,False,15,Teacher,46,64,57,98,75,92,61,0.9622261142358624,67.0,Pass,Pass
+352,Tammy,Barry,tammy.barry.352@gslingacademy.com,female,False,1,False,5,Game Developer,42,76,97,32,89,60,85,0.9672737528048563,57.0,Pass,Pass
+353,Ryan,Hull,ryan.hull.353@gslingacademy.com,male,False,1,True,14,Unknown,93,98,60,93,77,93,83,0.8909768295486638,82.0,Pass,Pass
+354,Samuel,Jackson,samuel.jackson.354@gslingacademy.com,male,False,4,False,1,Game Developer,68,64,46,92,68,97,61,0.7235594674693229,68.66666666666667,Pass,Pass
+355,Joshua,Smith,joshua.smith.355@gslingacademy.com,male,False,5,False,10,Construction Engineer,44,91,69,71,91,73,88,0.9472421320656995,61.333333333333336,Pass,Pass
+356,Sydney,Stevenson,sydney.stevenson.356@gslingacademy.com,female,False,6,False,5,Business Owner,97,58,67,37,60,52,82,0.8832620287094346,67.0,Pass,Pass
+357,Christopher,Rios,christopher.rios.357@gslingacademy.com,male,False,2,False,26,Unknown,56,77,45,98,88,77,62,0.8075463059774265,66.33333333333333,Pass,Pass
+358,Brenda,Collins,brenda.collins.358@gslingacademy.com,female,False,2,True,26,Lawyer,43,81,95,80,74,82,67,0.9408690491105053,72.66666666666667,Pass,Pass
+359,Diana,Griffin,diana.griffin.359@gslingacademy.com,female,False,2,False,14,Government Officer,80,94,46,78,84,77,79,0.9712651875663164,68.0,Pass,Pass
+360,Gary,Gray,gary.gray.360@gslingacademy.com,male,False,7,True,21,Construction Engineer,76,76,81,82,99,64,83,0.9231743331850875,79.66666666666667,Pass,Pass
+361,Kimberly,Torres,kimberly.torres.361@gslingacademy.com,female,False,2,False,32,Software Engineer,61,87,43,61,95,70,87,0.6026910055699807,55.0,Pass,Pass
+362,Jeffrey,Booker,jeffrey.booker.362@gslingacademy.com,male,False,0,False,30,Software Engineer,36,86,64,36,66,98,97,0.6148141616871895,45.333333333333336,Fail,Fail
+363,Nicole,Buchanan,nicole.buchanan.363@gslingacademy.com,female,False,3,False,13,Teacher,85,79,44,84,99,91,98,0.9516321342412843,71.0,Pass,Pass
+364,Kristin,Johnson,kristin.johnson.364@gslingacademy.com,female,False,7,False,33,Banker,56,76,74,50,84,96,61,0.9454112758186093,60.0,Pass,Pass
+365,Emily,Bell,emily.bell.365@gslingacademy.com,female,False,3,False,15,Accountant,91,92,96,71,49,93,75,0.8752095738104773,86.0,Pass,Pass
+366,Francis,Nelson,francis.nelson.366@gslingacademy.com,male,False,10,False,33,Unknown,82,64,50,42,65,94,96,0.9595888755710552,58.0,Pass,Pass
+367,Tracy,Harris,tracy.harris.367@gslingacademy.com,male,False,2,False,11,Designer,78,73,31,62,96,86,89,0.8283903537450672,57.0,Pass,Pass
+368,Sheila,Sosa,sheila.sosa.368@gslingacademy.com,female,False,2,False,30,Unknown,71,70,70,33,60,79,79,0.7213867831730711,58.0,Pass,Pass
+369,Ashley,Mendez,ashley.mendez.369@gslingacademy.com,female,False,7,False,2,Business Owner,33,53,52,81,59,95,80,0.8691671212783441,55.333333333333336,Pass,Pass
+370,Matthew,Griffin,matthew.griffin.370@gslingacademy.com,male,False,3,False,4,Stock Investor,73,61,81,78,66,60,76,0.98837636471711,77.33333333333333,Pass,Pass
+371,Timothy,Mann,timothy.mann.371@gslingacademy.com,male,False,3,False,32,Software Engineer,98,96,75,96,69,69,81,0.999276860662931,89.66666666666667,Pass,Pass
+372,Christine,Foster,christine.foster.372@gslingacademy.com,female,True,7,False,0,Business Owner,45,55,54,40,73,77,61,0.7921800279596563,46.333333333333336,Fail,Fail
+373,Julie,Yates,julie.yates.373@gslingacademy.com,female,False,2,False,4,Business Owner,65,95,42,75,99,58,94,0.7961120038097795,60.666666666666664,Pass,Pass
+374,William,Ballard,william.ballard.374@gslingacademy.com,male,True,10,True,0,Business Owner,78,65,62,64,77,97,96,0.7256546237526528,68.0,Pass,Pass
+375,Kristen,Adams,kristen.adams.375@gslingacademy.com,female,False,5,True,21,Unknown,30,72,41,38,69,73,80,0.9067409131972488,36.333333333333336,Fail,Fail
+376,Chelsea,Mitchell,chelsea.mitchell.376@gslingacademy.com,female,False,2,False,29,Writer,76,87,66,41,71,90,90,0.7591281893160393,61.0,Pass,Pass
+377,Patrick,Everett,patrick.everett.377@gslingacademy.com,male,False,3,False,32,Unknown,56,94,35,68,68,79,68,0.9028454520023674,53.0,Pass,Pass
+378,Carla,Parker,carla.parker.378@gslingacademy.com,female,False,7,False,14,Unknown,78,69,98,92,76,63,71,0.8982298770428148,89.33333333333333,Pass,Pass
+379,Casey,Galvan,casey.galvan.379@gslingacademy.com,male,False,1,False,25,Lawyer,33,89,93,59,60,99,93,0.864862698986009,61.666666666666664,Pass,Pass
+380,Eric,Moran,eric.moran.380@gslingacademy.com,male,False,7,True,4,Unknown,48,79,32,47,93,63,98,0.6822089060664281,42.333333333333336,Fail,Fail
+381,Tabitha,Hudson,tabitha.hudson.381@gslingacademy.com,female,False,2,True,32,Stock Investor,81,83,70,43,76,94,60,0.7576962679278897,64.66666666666667,Pass,Pass
+382,Lance,Salazar,lance.salazar.382@gslingacademy.com,male,False,2,False,7,Unknown,56,83,56,84,84,74,62,0.9806340561743166,65.33333333333333,Pass,Pass
+383,Melissa,Williamson,melissa.williamson.383@gslingacademy.com,female,True,1,False,22,Software Engineer,76,79,88,40,79,74,61,0.9689691163774314,68.0,Pass,Pass
+384,James,Castro,james.castro.384@gslingacademy.com,male,False,5,False,3,Unknown,42,61,69,68,90,92,80,0.6943579230685684,59.666666666666664,Pass,Pass
+385,Joseph,Johnson,joseph.johnson.385@gslingacademy.com,male,True,8,False,1,Business Owner,73,69,57,68,70,78,66,0.7723500301109212,66.0,Pass,Pass
+386,Gene,Woodward,gene.woodward.386@gslingacademy.com,male,False,4,True,23,Writer,76,94,76,85,63,98,98,0.829472927766676,79.0,Pass,Pass
+387,Patricia,Watson,patricia.watson.387@gslingacademy.com,female,False,0,False,42,Doctor,36,87,64,30,98,85,95,0.6637476426129837,43.333333333333336,Fail,Fail
+388,John,Carey,john.carey.388@gslingacademy.com,male,False,1,False,30,Scientist,98,98,70,46,100,77,76,0.836373208263822,71.33333333333333,Pass,Pass
+389,Sara,Cochran,sara.cochran.389@gslingacademy.com,female,False,1,False,1,Business Owner,41,51,86,37,66,64,88,0.983281915405366,54.666666666666664,Pass,Pass
+390,Jamie,Suarez,jamie.suarez.390@gslingacademy.com,female,True,3,True,17,Software Engineer,45,96,83,69,86,94,89,0.6221260626935532,65.66666666666667,Pass,Pass
+391,Steven,Frazier,steven.frazier.391@gslingacademy.com,male,False,2,False,48,Doctor,43,88,41,44,98,89,96,0.9617218560457953,42.666666666666664,Fail,Fail
+392,Nicholas,Hart,nicholas.hart.392@gslingacademy.com,male,False,4,True,24,Software Engineer,78,67,62,68,77,72,72,0.6630249753396685,69.33333333333333,Pass,Pass
+393,Cheryl,Arias,cheryl.arias.393@gslingacademy.com,female,False,6,False,31,Writer,44,81,80,44,78,94,85,0.8375633896014716,56.0,Pass,Pass
+394,Marc,Brock,marc.brock.394@gslingacademy.com,male,True,7,False,0,Business Owner,79,65,40,61,76,58,84,0.9343271671708416,60.0,Pass,Pass
+395,Timothy,Perez,timothy.perez.395@gslingacademy.com,male,False,9,False,2,Business Owner,75,86,44,55,66,74,96,0.6327928075372437,58.0,Pass,Pass
+396,Courtney,Rodriguez,courtney.rodriguez.396@gslingacademy.com,female,False,1,False,24,Lawyer,94,97,66,69,86,85,73,0.67110792048262,76.33333333333333,Pass,Pass
+397,Samantha,Clark,samantha.clark.397@gslingacademy.com,female,False,7,False,2,Business Owner,57,65,57,44,56,73,95,0.8915380447200159,52.666666666666664,Pass,Pass
+398,Francisco,Reilly,francisco.reilly.398@gslingacademy.com,male,False,0,False,32,Software Engineer,91,97,98,60,80,80,84,0.8322616801904656,83.0,Pass,Pass
+399,Denise,Young,denise.young.399@gslingacademy.com,female,False,2,False,4,Government Officer,67,68,31,89,79,66,66,0.6539309664451037,62.333333333333336,Pass,Pass
+400,Darrell,Williams,darrell.williams.400@gslingacademy.com,male,False,4,False,32,Software Engineer,68,87,84,72,95,88,62,0.6923396895027352,74.66666666666667,Pass,Pass
+401,Andrew,Smith,andrew.smith.401@gslingacademy.com,male,False,3,False,16,Stock Investor,33,86,35,99,96,77,60,0.8391762998193585,55.666666666666664,Pass,Pass
+402,Teresa,Stafford,teresa.stafford.402@gslingacademy.com,female,False,1,False,20,Banker,87,92,38,43,89,92,76,0.92248629464071,56.0,Pass,Pass
+403,Cory,Harris,cory.harris.403@gslingacademy.com,male,False,4,False,28,Construction Engineer,63,72,90,95,68,85,78,0.8552410122891736,82.66666666666667,Pass,Pass
+404,Douglas,Irwin,douglas.irwin.404@gslingacademy.com,male,False,7,False,30,Software Engineer,70,79,47,68,67,68,72,0.9365685069167607,61.666666666666664,Pass,Pass
+405,Deborah,Miller,deborah.miller.405@gslingacademy.com,female,False,3,False,17,Banker,95,61,93,91,60,86,62,0.7030017415875515,93.0,Pass,Pass
+406,Autumn,Hernandez,autumn.hernandez.406@gslingacademy.com,female,False,5,False,25,Unknown,81,70,52,55,79,77,68,0.6202415321109929,62.666666666666664,Pass,Pass
+407,Paul,Serrano,paul.serrano.407@gslingacademy.com,male,False,5,False,18,Accountant,30,82,55,33,70,89,76,0.9464813846419385,39.333333333333336,Fail,Fail
+408,Matthew,Griffin,matthew.griffin.408@gslingacademy.com,male,True,1,False,23,Software Engineer,32,63,91,95,69,92,77,0.7247708741724872,72.66666666666667,Pass,Pass
+409,Evan,Holmes,evan.holmes.409@gslingacademy.com,male,False,4,True,23,Software Engineer,50,77,97,86,80,94,74,0.9073304705135937,77.66666666666667,Pass,Pass
+410,Cynthia,Baker,cynthia.baker.410@gslingacademy.com,female,False,6,False,21,Software Engineer,50,84,33,72,94,87,85,0.8758911331856482,51.666666666666664,Pass,Pass
+411,Sandra,Melendez,sandra.melendez.411@gslingacademy.com,female,False,3,False,27,Software Engineer,79,76,92,55,93,85,75,0.9310629752539934,75.33333333333333,Pass,Pass
+412,Claudia,Munoz,claudia.munoz.412@gslingacademy.com,female,False,5,False,14,Software Engineer,98,66,81,90,87,89,61,0.8642520269108266,89.66666666666667,Pass,Pass
+413,Christopher,Nguyen,christopher.nguyen.413@gslingacademy.com,male,False,2,True,37,Doctor,38,93,39,83,97,92,90,0.8340577045549439,53.333333333333336,Pass,Pass
+414,David,Jennings,david.jennings.414@gslingacademy.com,male,False,3,False,29,Accountant,44,82,37,32,36,61,88,0.9743866478829196,37.666666666666664,Fail,Fail
+415,Joel,Morris,joel.morris.415@gslingacademy.com,male,True,6,False,4,Business Owner,90,76,36,92,66,54,91,0.7660730828629425,72.66666666666667,Pass,Pass
+416,Rhonda,Bradley,rhonda.bradley.416@gslingacademy.com,female,False,3,False,16,Banker,36,89,50,63,81,92,97,0.9964813878388523,49.666666666666664,Fail,Fail
+417,Melissa,Brown,melissa.brown.417@gslingacademy.com,female,False,4,False,30,Accountant,39,78,93,70,48,68,75,0.6900972459538092,67.33333333333333,Pass,Pass
+418,Matthew,Kramer,matthew.kramer.418@gslingacademy.com,male,True,7,False,1,Business Owner,63,56,54,60,98,92,73,0.9152377407900755,59.0,Pass,Pass
+419,Austin,Bass,austin.bass.419@gslingacademy.com,male,False,3,True,24,Software Engineer,50,99,41,70,92,90,77,0.8737731322972424,53.666666666666664,Pass,Pass
+420,Jennifer,West,jennifer.west.420@gslingacademy.com,female,False,2,False,35,Writer,78,97,46,43,95,90,95,0.8963278022269328,55.666666666666664,Pass,Pass
+421,Patricia,Mccormick,patricia.mccormick.421@gslingacademy.com,female,False,1,False,14,Teacher,68,69,37,38,69,77,87,0.8426938538850988,47.666666666666664,Fail,Fail
+422,Sandra,Jacobs,sandra.jacobs.422@gslingacademy.com,female,False,1,False,3,Designer,53,62,55,96,82,91,96,0.9370466481003372,68.0,Pass,Pass
+423,Jasmine,Clark,jasmine.clark.423@gslingacademy.com,female,False,4,False,15,Accountant,88,79,41,98,31,99,84,0.9209992142389207,75.66666666666667,Pass,Pass
+424,Jeffrey,Young,jeffrey.young.424@gslingacademy.com,male,False,5,False,23,Software Engineer,71,96,58,59,91,68,71,0.6702529205257247,62.666666666666664,Pass,Pass
+425,Jason,Hernandez,jason.hernandez.425@gslingacademy.com,male,False,6,False,19,Unknown,57,79,56,32,76,68,95,0.7176126028805372,48.333333333333336,Fail,Fail
+426,Christopher,Hamilton,christopher.hamilton.426@gslingacademy.com,male,False,3,False,33,Doctor,82,68,62,44,95,88,83,0.6076785423226347,62.666666666666664,Pass,Pass
+427,Monique,Peterson,monique.peterson.427@gslingacademy.com,female,False,0,False,14,Banker,61,69,49,64,65,89,69,0.6886944427007373,58.0,Pass,Pass
+428,Jill,Sexton,jill.sexton.428@gslingacademy.com,female,False,1,True,0,Artist,85,84,31,50,93,84,69,0.8889236089017292,55.333333333333336,Pass,Pass
+429,Jennifer,Kemp,jennifer.kemp.429@gslingacademy.com,female,False,1,False,34,Lawyer,96,93,85,72,81,87,76,0.613498286294511,84.33333333333333,Pass,Pass
+430,David,Harris,david.harris.430@gslingacademy.com,male,False,5,False,33,Scientist,63,99,77,59,93,95,93,0.737600231874314,66.33333333333333,Pass,Pass
+431,Cheryl,Snyder,cheryl.snyder.431@gslingacademy.com,female,False,7,False,7,Stock Investor,83,89,31,57,86,61,81,0.9586272959202795,57.0,Pass,Pass
+432,Nathan,Armstrong,nathan.armstrong.432@gslingacademy.com,male,False,2,False,18,Software Engineer,54,96,42,46,87,94,60,0.7387839861072594,47.333333333333336,Fail,Fail
+433,Patrick,Ryan,patrick.ryan.433@gslingacademy.com,male,False,9,False,4,Business Owner,76,55,82,62,54,94,61,0.6883048033671886,73.33333333333333,Pass,Pass
+434,Christian,Wilkins,christian.wilkins.434@gslingacademy.com,male,False,6,False,10,Real Estate Developer,87,87,41,43,66,67,99,0.9532599699957626,57.0,Pass,Pass
+435,Clinton,Martin,clinton.martin.435@gslingacademy.com,male,True,2,False,22,Software Engineer,94,83,91,44,94,93,69,0.7094510992380104,76.33333333333333,Pass,Pass
+436,Adriana,Sandoval,adriana.sandoval.436@gslingacademy.com,female,False,5,False,28,Stock Investor,47,90,90,96,88,90,74,0.8808332599829685,77.66666666666667,Pass,Pass
+437,Jeremy,Harvey,jeremy.harvey.437@gslingacademy.com,male,False,2,False,2,Real Estate Developer,41,87,56,95,62,60,79,0.9110554386908779,64.0,Pass,Pass
+438,Caitlin,Murillo,caitlin.murillo.438@gslingacademy.com,female,False,1,False,0,Business Owner,46,86,63,61,60,50,79,0.6025148645175481,56.666666666666664,Pass,Pass
+439,Andrew,Green,andrew.green.439@gslingacademy.com,male,False,3,False,24,Doctor,74,60,88,61,98,75,94,0.9487740210384011,74.33333333333333,Pass,Pass
+440,Rodney,Bennett,rodney.bennett.440@gslingacademy.com,male,False,2,False,15,Construction Engineer,72,63,36,97,69,94,98,0.8605881310191457,68.33333333333333,Pass,Pass
+441,Megan,Moyer,megan.moyer.441@gslingacademy.com,female,True,2,False,1,Artist,77,95,83,46,97,99,60,0.7651984347234758,68.66666666666667,Pass,Pass
+442,Mathew,Burns,mathew.burns.442@gslingacademy.com,male,False,1,False,8,Stock Investor,69,74,58,86,99,99,85,0.6685645417395878,71.0,Pass,Pass
+443,Tammie,Stanley,tammie.stanley.443@gslingacademy.com,female,False,7,False,9,Teacher,69,70,53,94,93,81,63,0.9965643470720447,72.0,Pass,Pass
+444,James,Glover,james.glover.444@gslingacademy.com,male,False,4,False,33,Software Engineer,92,87,92,75,65,94,67,0.8105263248386395,86.33333333333333,Pass,Pass
+445,Michelle,Reeves,michelle.reeves.445@gslingacademy.com,female,False,3,False,32,Accountant,78,69,52,76,39,95,82,0.9240576072587293,68.66666666666667,Pass,Pass
+446,Rhonda,Hall,rhonda.hall.446@gslingacademy.com,female,True,9,False,4,Business Owner,42,90,52,52,91,77,99,0.9423184746938335,48.666666666666664,Fail,Fail
+447,Matthew,Kidd,matthew.kidd.447@gslingacademy.com,male,False,2,False,2,Business Owner,61,64,33,82,63,82,83,0.6524263993214922,58.666666666666664,Pass,Pass
+448,Joseph,Stone,joseph.stone.448@gslingacademy.com,male,False,3,False,20,Designer,39,61,60,79,79,65,89,0.9817642711004635,59.333333333333336,Pass,Pass
+449,Jessica,Mendoza,jessica.mendoza.449@gslingacademy.com,female,False,1,False,21,Software Engineer,99,96,47,55,93,87,96,0.9316315004201017,67.0,Pass,Pass
+450,Susan,Brown,susan.brown.450@gslingacademy.com,female,False,3,False,29,Lawyer,77,82,99,49,76,97,86,0.7224672451610427,75.0,Pass,Pass
+451,Lori,Ryan,lori.ryan.451@gslingacademy.com,female,False,3,False,13,Unknown,44,87,65,69,64,85,72,0.9118073038106995,59.333333333333336,Pass,Pass
+452,Ryan,Cruz,ryan.cruz.452@gslingacademy.com,male,False,1,False,24,Accountant,78,67,37,59,98,75,88,0.9775104501561834,58.0,Pass,Pass
+453,Nicholas,Johnson,nicholas.johnson.453@gslingacademy.com,male,False,7,False,30,Doctor,60,98,54,63,96,77,96,0.7396225557665487,59.0,Pass,Pass
+454,Joseph,Schmidt,joseph.schmidt.454@gslingacademy.com,male,False,1,False,25,Stock Investor,32,94,56,74,92,86,87,0.6121318614229544,54.0,Pass,Pass
+455,Daniel,Brown,daniel.brown.455@gslingacademy.com,male,False,1,False,1,Designer,62,78,76,52,92,99,97,0.6834945963029329,63.333333333333336,Pass,Pass
+456,Harold,Vazquez,harold.vazquez.456@gslingacademy.com,male,False,4,False,27,Software Engineer,97,76,57,45,100,69,71,0.9074459674259167,66.33333333333333,Pass,Pass
+457,Lance,Parsons,lance.parsons.457@gslingacademy.com,male,False,0,True,4,Real Estate Developer,71,88,61,95,72,60,69,0.9474265168366474,75.66666666666667,Pass,Pass
+458,Jill,Mathews,jill.mathews.458@gslingacademy.com,female,False,2,True,32,Banker,73,87,38,62,68,89,77,0.6280733411584987,57.666666666666664,Pass,Pass
+459,Crystal,Nguyen,crystal.nguyen.459@gslingacademy.com,female,False,1,False,1,Artist,94,73,70,92,82,69,100,0.7019319576572569,85.33333333333333,Pass,Pass
+460,Susan,Perez,susan.perez.460@gslingacademy.com,female,False,2,False,32,Designer,69,72,80,39,95,90,99,0.6272812917177968,62.666666666666664,Pass,Pass
+461,Brenda,Powers,brenda.powers.461@gslingacademy.com,female,False,1,True,4,Real Estate Developer,40,76,74,64,88,87,62,0.7589510829546231,59.333333333333336,Pass,Pass
+462,Samuel,Thompson,samuel.thompson.462@gslingacademy.com,male,False,4,False,28,Software Engineer,81,97,61,45,83,79,62,0.6876052034292902,62.333333333333336,Pass,Pass
+463,Taylor,Nelson,taylor.nelson.463@gslingacademy.com,female,False,3,True,32,Lawyer,55,81,47,48,96,96,89,0.8965378743557808,50.0,Pass,Pass
+464,Kimberly,West,kimberly.west.464@gslingacademy.com,female,False,1,False,33,Doctor,60,71,34,54,92,60,78,0.7623698305713613,49.333333333333336,Fail,Fail
+465,Brad,Lee,brad.lee.465@gslingacademy.com,male,True,2,False,4,Business Owner,60,90,68,62,50,93,71,0.6789133810265175,63.333333333333336,Pass,Pass
+466,Clayton,Green,clayton.green.466@gslingacademy.com,male,False,1,False,31,Software Engineer,57,88,67,39,77,83,64,0.9658839099474936,54.333333333333336,Pass,Pass
+467,Richard,Anderson,richard.anderson.467@gslingacademy.com,male,False,5,False,17,Construction Engineer,83,95,57,40,64,66,97,0.7897391188300711,60.0,Pass,Pass
+468,Antonio,Flores,antonio.flores.468@gslingacademy.com,male,False,2,False,23,Doctor,71,84,55,70,87,97,91,0.6511837269613469,65.33333333333333,Pass,Pass
+469,Margaret,Mullins,margaret.mullins.469@gslingacademy.com,female,False,0,False,29,Software Engineer,56,82,81,53,72,90,71,0.6549867481811265,63.333333333333336,Pass,Pass
+470,Michael,Ball,michael.ball.470@gslingacademy.com,male,False,2,False,19,Software Engineer,40,85,93,67,74,87,74,0.754425697098877,66.66666666666667,Pass,Pass
+471,Allen,Booth,allen.booth.471@gslingacademy.com,male,True,4,True,26,Banker,86,71,51,99,63,93,67,0.9511915522716479,78.66666666666667,Pass,Pass
+472,Stephanie,Clark,stephanie.clark.472@gslingacademy.com,female,False,7,False,7,Real Estate Developer,30,93,79,67,96,79,88,0.7249855305349187,58.666666666666664,Pass,Pass
+473,Sharon,Nelson,sharon.nelson.473@gslingacademy.com,female,False,6,False,4,Real Estate Developer,70,68,75,90,66,69,87,0.7383844057558311,78.33333333333333,Pass,Pass
+474,Marco,Clark,marco.clark.474@gslingacademy.com,male,False,6,False,22,Doctor,95,98,37,66,86,86,89,0.8805045178239579,66.0,Pass,Pass
+475,Victor,Smith,victor.smith.475@gslingacademy.com,male,True,6,True,4,Business Owner,39,78,78,90,79,92,63,0.8443764382370043,69.0,Pass,Pass
+476,Christina,Patterson,christina.patterson.476@gslingacademy.com,female,False,3,False,29,Lawyer,67,90,94,91,90,91,90,0.8230230338402095,84.0,Pass,Pass
+477,Jerry,Knight,jerry.knight.477@gslingacademy.com,male,False,8,True,21,Stock Investor,85,60,61,45,72,76,85,0.7181354191366218,63.666666666666664,Pass,Pass
+478,Madison,Jacobs,madison.jacobs.478@gslingacademy.com,female,False,3,False,5,Real Estate Developer,83,87,30,93,63,62,95,0.8253715977033809,68.66666666666667,Pass,Pass
+479,Douglas,Watson,douglas.watson.479@gslingacademy.com,male,False,5,False,15,Unknown,72,84,56,69,91,83,84,0.6785332395494199,65.66666666666667,Pass,Pass
+480,Manuel,Barrett,manuel.barrett.480@gslingacademy.com,male,False,3,True,10,Unknown,60,98,60,74,71,92,63,0.6531530176346798,64.66666666666667,Pass,Pass
+481,Janet,Martin,janet.martin.481@gslingacademy.com,female,True,7,False,2,Business Owner,53,54,91,96,67,74,85,0.7880381631088649,80.0,Pass,Pass
+482,Teresa,Flores,teresa.flores.482@gslingacademy.com,female,False,4,True,0,Real Estate Developer,30,77,71,74,94,69,72,0.9746688361896246,58.333333333333336,Pass,Pass
+483,Anthony,Mullins,anthony.mullins.483@gslingacademy.com,male,False,5,True,3,Artist,87,88,35,33,83,87,62,0.9544583755653455,51.666666666666664,Pass,Pass
+484,Julie,Zamora,julie.zamora.484@gslingacademy.com,female,False,6,True,1,Unknown,75,82,86,89,98,60,65,0.9569734642530155,83.33333333333333,Pass,Pass
+485,Maria,Nguyen,maria.nguyen.485@gslingacademy.com,female,False,3,True,26,Accountant,98,83,79,47,88,61,61,0.7284997211390843,74.66666666666667,Pass,Pass
+486,Selena,Castro,selena.castro.486@gslingacademy.com,female,True,5,False,2,Business Owner,86,96,78,95,78,77,95,0.7456284884590528,86.33333333333333,Pass,Pass
+487,Whitney,Miller,whitney.miller.487@gslingacademy.com,female,False,3,False,21,Unknown,78,89,48,77,95,70,75,0.7558882479365499,67.66666666666667,Pass,Pass
+488,Brenda,Mooney,brenda.mooney.488@gslingacademy.com,female,False,10,False,5,Business Owner,76,60,61,91,93,78,81,0.8690834229047875,76.0,Pass,Pass
+489,Angela,Allen,angela.allen.489@gslingacademy.com,female,True,10,False,5,Business Owner,58,93,48,59,94,74,76,0.7838382295505624,55.0,Pass,Pass
+490,Erica,Cohen,erica.cohen.490@gslingacademy.com,female,False,5,False,0,Business Owner,87,67,70,80,73,90,91,0.7694522472805734,79.0,Pass,Pass
+491,Kelly,Sanders,kelly.sanders.491@gslingacademy.com,female,False,5,True,10,Teacher,68,61,82,32,62,79,94,0.7482626341977604,60.666666666666664,Pass,Pass
+492,Michael,Clark,michael.clark.492@gslingacademy.com,male,False,5,False,2,Artist,74,63,86,76,69,94,80,0.809179867416656,78.66666666666667,Pass,Pass
+493,Tammy,Fields,tammy.fields.493@gslingacademy.com,female,False,5,True,24,Banker,93,96,37,52,76,77,61,0.9175744607987062,60.666666666666664,Pass,Pass
+494,Steven,Pennington,steven.pennington.494@gslingacademy.com,male,False,4,False,46,Doctor,48,98,56,33,100,86,87,0.9504492282480903,45.666666666666664,Fail,Fail
+495,Matthew,Chavez,matthew.chavez.495@gslingacademy.com,male,False,3,False,31,Writer,46,98,64,89,99,94,79,0.705543019704296,66.33333333333333,Pass,Pass
+496,Stephen,Gallagher,stephen.gallagher.496@gslingacademy.com,male,False,1,False,33,Lawyer,47,82,88,46,64,91,79,0.985533172723221,60.333333333333336,Pass,Pass
+497,Victoria,Anderson,victoria.anderson.497@gslingacademy.com,female,False,5,False,26,Stock Investor,57,81,79,36,80,84,70,0.9386444223913901,57.333333333333336,Pass,Pass
+498,Thomas,Schroeder,thomas.schroeder.498@gslingacademy.com,male,False,2,False,19,Accountant,30,93,99,88,69,78,87,0.6896671352991665,72.33333333333333,Pass,Pass
+499,Mark,Sanchez,mark.sanchez.499@gslingacademy.com,male,False,3,False,25,Software Engineer,42,70,49,94,71,85,70,0.6292219666935841,61.666666666666664,Pass,Pass
+500,Katelyn,Moses,katelyn.moses.500@gslingacademy.com,female,False,3,False,24,Accountant,83,96,47,31,94,76,88,0.6789044161982869,53.666666666666664,Pass,Pass
+501,Corey,Davis,corey.davis.501@gslingacademy.com,male,False,1,False,21,Stock Investor,67,99,74,57,94,77,84,0.9775162540163985,66.0,Pass,Pass
+502,Susan,Klein,susan.klein.502@gslingacademy.com,female,True,8,True,0,Business Owner,92,99,55,48,87,76,60,0.8229809025936943,65.0,Pass,Pass
+503,John,Martinez,john.martinez.503@gslingacademy.com,male,False,4,False,30,Banker,94,79,61,85,86,89,100,0.6452902647178502,80.0,Pass,Pass
+504,Kendra,Robertson,kendra.robertson.504@gslingacademy.com,female,False,4,False,32,Software Engineer,31,99,49,83,72,92,70,0.6871441286010532,54.333333333333336,Pass,Pass
+505,Tamara,Olson,tamara.olson.505@gslingacademy.com,female,False,8,False,15,Unknown,71,80,81,52,68,75,90,0.9634442480074663,68.0,Pass,Pass
+506,Sara,Frazier,sara.frazier.506@gslingacademy.com,female,False,6,False,15,Government Officer,50,94,98,33,91,65,96,0.7053243350624827,60.333333333333336,Pass,Pass
+507,Morgan,Moore,morgan.moore.507@gslingacademy.com,female,False,3,True,4,Game Developer,55,95,51,90,92,99,88,0.6585795144887217,65.33333333333333,Pass,Pass
+508,Eric,Snyder,eric.snyder.508@gslingacademy.com,male,False,1,True,27,Software Engineer,96,91,70,63,76,70,64,0.9303753629254792,76.33333333333333,Pass,Pass
+509,Paul,Hale,paul.hale.509@gslingacademy.com,male,False,5,False,33,Construction Engineer,36,92,53,40,84,81,82,0.7480044878710755,43.0,Fail,Fail
+510,Dale,Martinez,dale.martinez.510@gslingacademy.com,male,False,7,False,25,Software Engineer,91,94,84,43,60,77,77,0.9383518650376432,72.66666666666667,Pass,Pass
+511,Sandra,Prince,sandra.prince.511@gslingacademy.com,female,False,0,False,29,Lawyer,72,94,37,85,84,95,65,0.8676228153143011,64.66666666666667,Pass,Pass
+512,Dawn,Poole,dawn.poole.512@gslingacademy.com,female,False,2,False,13,Unknown,81,75,31,64,63,82,80,0.77864563103905,58.666666666666664,Pass,Pass
+513,Emily,Jordan,emily.jordan.513@gslingacademy.com,female,False,3,False,49,Doctor,60,96,60,43,95,92,95,0.6917240680139014,54.333333333333336,Pass,Pass
+514,John,Owen,john.owen.514@gslingacademy.com,male,False,6,False,34,Lawyer,32,85,78,52,63,99,68,0.8974429408991624,54.0,Pass,Pass
+515,Andrew,Best,andrew.best.515@gslingacademy.com,male,True,4,False,28,Construction Engineer,39,79,69,68,85,71,95,0.7043317886274646,58.666666666666664,Pass,Pass
+516,Holly,Burns,holly.burns.516@gslingacademy.com,female,False,2,False,44,Doctor,59,88,32,98,85,94,93,0.8956894769925868,63.0,Pass,Pass
+517,Alicia,Rodriguez,alicia.rodriguez.517@gslingacademy.com,female,False,1,False,14,Software Engineer,95,87,67,52,91,88,93,0.9058036031825155,71.33333333333333,Pass,Pass
+518,Erin,Ray,erin.ray.518@gslingacademy.com,female,False,4,False,1,Real Estate Developer,58,61,91,80,63,66,80,0.7739327249923833,76.33333333333333,Pass,Pass
+519,Todd,Griffith,todd.griffith.519@gslingacademy.com,male,False,6,False,22,Software Engineer,84,92,41,52,75,62,94,0.9819495478250173,59.0,Pass,Pass
+520,Melinda,Payne,melinda.payne.520@gslingacademy.com,female,False,2,False,11,Teacher,41,69,82,43,89,84,66,0.6919405157732647,55.333333333333336,Pass,Pass
+521,Cynthia,Williams,cynthia.williams.521@gslingacademy.com,female,False,3,False,2,Unknown,31,98,36,77,88,64,60,0.7905546616855581,48.0,Fail,Fail
+522,Jenny,Washington,jenny.washington.522@gslingacademy.com,female,False,9,False,3,Business Owner,55,55,96,64,56,91,81,0.956264355465339,71.66666666666667,Pass,Pass
+523,Angela,Joyce,angela.joyce.523@gslingacademy.com,female,False,5,False,28,Banker,82,100,70,81,83,75,72,0.9922711716013087,77.66666666666667,Pass,Pass
+524,William,Alvarado,william.alvarado.524@gslingacademy.com,male,True,2,False,0,Business Owner,68,95,48,89,53,59,66,0.9284587426372471,68.33333333333333,Pass,Pass
+525,Michael,Mercer,michael.mercer.525@gslingacademy.com,male,False,5,False,22,Banker,65,87,71,64,96,75,93,0.9555402918163841,66.66666666666667,Pass,Pass
+526,Erin,Miller,erin.miller.526@gslingacademy.com,female,True,8,False,3,Business Owner,62,96,66,70,63,57,90,0.7383064447127323,66.0,Pass,Pass
+527,Robert,Heath,robert.heath.527@gslingacademy.com,male,False,2,False,25,Unknown,91,91,49,30,98,71,89,0.6979102841813537,56.666666666666664,Pass,Pass
+528,Deborah,Rojas,deborah.rojas.528@gslingacademy.com,female,False,3,True,1,Business Owner,78,55,32,91,55,50,64,0.6646550551017626,67.0,Pass,Pass
+529,Diana,Jones,diana.jones.529@gslingacademy.com,female,False,7,False,37,Doctor,96,96,54,61,91,96,87,0.6423200877286813,70.33333333333333,Pass,Pass
+530,Meredith,Clark,meredith.clark.530@gslingacademy.com,female,False,3,True,28,Software Engineer,85,77,98,67,63,84,99,0.6108334630237291,83.33333333333333,Pass,Pass
+531,Christina,Garrett,christina.garrett.531@gslingacademy.com,female,False,3,False,30,Scientist,53,76,73,46,94,99,94,0.8834032033714099,57.333333333333336,Pass,Pass
+532,Daniel,Jackson,daniel.jackson.532@gslingacademy.com,male,False,1,False,19,Stock Investor,59,89,95,47,100,88,79,0.870667807488678,67.0,Pass,Pass
+533,Bradley,Robinson,bradley.robinson.533@gslingacademy.com,male,True,7,False,2,Business Owner,83,92,47,43,85,55,76,0.8977018959480235,57.666666666666664,Pass,Pass
+534,Phyllis,Schneider,phyllis.schneider.534@gslingacademy.com,female,True,4,False,26,Unknown,30,87,47,67,89,77,66,0.7941025579269665,48.0,Fail,Fail
+535,Thomas,Clark,thomas.clark.535@gslingacademy.com,male,False,10,True,0,Business Owner,83,79,78,46,92,57,61,0.7040489274689268,69.0,Pass,Pass
+536,Gregory,Gonzalez,gregory.gonzalez.536@gslingacademy.com,male,False,4,False,5,Game Developer,96,70,78,39,65,78,83,0.8445355527380074,71.0,Pass,Pass
+537,Michelle,Roth,michelle.roth.537@gslingacademy.com,female,False,0,False,17,Software Engineer,87,69,34,96,77,88,75,0.6561249203691734,72.33333333333333,Pass,Pass
+538,Christopher,Murphy,christopher.murphy.538@gslingacademy.com,male,False,2,False,26,Lawyer,86,88,62,74,92,81,89,0.8393128200119089,74.0,Pass,Pass
+539,Mark,Davis,mark.davis.539@gslingacademy.com,male,False,2,False,32,Unknown,58,83,49,84,81,72,98,0.7476432338996298,63.666666666666664,Pass,Pass
+540,Lauren,Harrington,lauren.harrington.540@gslingacademy.com,female,False,6,True,16,Software Engineer,46,96,43,73,68,97,73,0.7919410395745792,54.0,Pass,Pass
+541,Michelle,Owens,michelle.owens.541@gslingacademy.com,female,True,8,False,2,Business Owner,37,52,95,44,89,76,70,0.6691292329691837,58.666666666666664,Pass,Pass
+542,Scott,Weaver,scott.weaver.542@gslingacademy.com,male,False,2,False,35,Construction Engineer,76,90,56,35,99,95,99,0.7807052462712474,55.666666666666664,Pass,Pass
+543,Monica,Williams,monica.williams.543@gslingacademy.com,female,False,0,False,17,Accountant,36,95,35,55,56,79,98,0.8698535078514633,42.0,Fail,Fail
+544,Kathryn,Hampton,kathryn.hampton.544@gslingacademy.com,female,False,9,False,3,Business Owner,79,92,61,49,79,66,96,0.8364787284862846,63.0,Pass,Pass
+545,Christina,Shields,christina.shields.545@gslingacademy.com,female,True,3,False,47,Doctor,43,87,98,74,92,88,100,0.6171902735262224,71.66666666666667,Pass,Pass
+546,Andrew,Thomas,andrew.thomas.546@gslingacademy.com,male,False,0,False,29,Lawyer,74,87,53,72,85,88,75,0.6892460095494225,66.33333333333333,Pass,Pass
+547,Holly,Sexton,holly.sexton.547@gslingacademy.com,female,False,10,False,5,Business Owner,43,58,53,31,58,51,80,0.7862472839042041,42.333333333333336,Fail,Fail
+548,Christopher,Peterson,christopher.peterson.548@gslingacademy.com,male,False,3,True,12,Designer,57,89,85,75,84,84,86,0.6853354368383997,72.33333333333333,Pass,Pass
+549,Eric,Murray,eric.murray.549@gslingacademy.com,male,False,2,False,35,Doctor,37,99,86,87,85,97,97,0.711822255075361,70.0,Pass,Pass
+550,Kristina,Watson,kristina.watson.550@gslingacademy.com,female,True,0,False,3,Game Developer,48,90,69,87,64,63,82,0.7844207594292841,68.0,Pass,Pass
+551,Greg,Martin,greg.martin.551@gslingacademy.com,male,True,8,False,2,Business Owner,71,54,83,57,90,91,95,0.6538483640287142,70.33333333333333,Pass,Pass
+552,Paul,Shaffer,paul.shaffer.552@gslingacademy.com,male,False,10,False,35,Software Engineer,85,100,72,39,97,98,98,0.7175898816708874,65.33333333333333,Pass,Pass
+553,Alexander,Daniel,alexander.daniel.553@gslingacademy.com,male,True,1,False,7,Government Officer,87,92,48,50,98,83,87,0.7158291568741014,61.666666666666664,Pass,Pass
+554,Carla,Davis,carla.davis.554@gslingacademy.com,female,False,4,False,15,Software Engineer,62,71,57,70,66,90,91,0.9795295861137366,63.0,Pass,Pass
+555,Chelsea,Clark,chelsea.clark.555@gslingacademy.com,female,False,1,False,3,Stock Investor,50,92,95,70,67,81,66,0.8431393158599036,71.66666666666667,Pass,Pass
+556,Justin,Douglas,justin.douglas.556@gslingacademy.com,male,False,2,False,35,Unknown,66,92,38,64,94,93,86,0.6583891725723199,56.0,Pass,Pass
+557,Charles,Reid,charles.reid.557@gslingacademy.com,male,False,3,True,28,Lawyer,50,87,72,89,89,93,85,0.9030261501490248,70.33333333333333,Pass,Pass
+558,Courtney,Moreno,courtney.moreno.558@gslingacademy.com,female,False,9,False,4,Business Owner,93,62,79,84,77,77,95,0.7706746927386817,85.33333333333333,Pass,Pass
+559,Justin,Mitchell,justin.mitchell.559@gslingacademy.com,male,False,1,True,4,Artist,61,67,37,31,69,80,98,0.889221247197429,43.0,Fail,Fail

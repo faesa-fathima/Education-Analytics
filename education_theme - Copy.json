@@ -1,0 +1,95 @@
+{
+  "name": "White & Orange Dashboard Theme",
+  "dataColors": ["#F57C00", "#FFA726", "#FB8C00", "#FFB74D", "#FF7043", "#EF6C00"],
+  "background": "#FFFFFF",
+  "foreground": "#212121",
+  "tableAccent": "#F57C00",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "solid": { "color": "#FFFFFF" } }],
+        "border": [{ "color": "#DDDDDD" }],
+        "color": [{ "color": "#212121" }],
+        "titleText": [{
+          "color": "#F57C00",
+          "fontSize": 14,
+          "fontFamily": "Segoe UI Semibold"
+        }],
+        "labels": [{
+          "color": "#424242",
+          "fontSize": 12,
+          "fontFamily": "Segoe UI"
+        }],
+        "header": [{
+          "fontColor": "#F57C00",
+          "background": "#FFF3E0",
+          "fontSize": 12,
+          "fontFamily": "Segoe UI"
+        }]
+      },
+      "card": {
+        "title": [{
+          "color": "#F57C00",
+          "fontSize": 12,
+          "fontFamily": "Segoe UI Semibold"
+        }],
+        "labels": [{
+          "color": "#212121",
+          "fontSize": 16,
+          "fontFamily": "Segoe UI Bold"
+        }]
+      },
+      "table": {
+        "grid": [{ "outlineColor": "#E0E0E0" }],
+        "values": [{
+          "color": "#212121",
+          "fontSize": 12
+        }],
+        "total": [{
+          "color": "#212121",
+          "fontSize": 13
+        }]
+      },
+      "matrix": {
+        "values": [{
+          "color": "#212121",
+          "fontSize": 12
+        }],
+        "columnHeaders": [{
+          "color": "#F57C00",
+          "fontSize": 13
+        }],
+        "rowHeaders": [{
+          "color": "#F57C00",
+          "fontSize": 13
+        }]
+      },
+      "donutChart": {
+        "labels": [{
+          "color": "#212121",
+          "fontSize": 12
+        }]
+      },
+      "barChart": {
+        "labels": [{
+          "color": "#212121",
+          "fontSize": 12
+        }],
+        "axis": [{
+          "color": "#616161",
+          "fontSize": 11
+        }]
+      },
+      "clusteredColumnChart": {
+        "labels": [{
+          "color": "#212121",
+          "fontSize": 12
+        }],
+        "axis": [{
+          "color": "#616161",
+          "fontSize": 11
+        }]
+      }
+    }
+  }
+}
